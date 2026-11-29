@@ -1,0 +1,7 @@
+node_modules/
+*.mp4
+*.wav
+02-videos/*/out/
+02-videos/*/render.log
+.gl-flag
+ENV-REPORT.md

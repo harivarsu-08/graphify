@@ -60,12 +60,12 @@ export const Mortarboard: React.FC<{ p: V3; rot?: V3; s?: number }> = ({ p, rot,
 /* balance scale: tip >0 lowers the left pan */
 export const Scale: React.FC<{ p: V3; tip: number; left?: string; right?: string }> = ({ p, tip, left = "CONFIDENCE", right = "PROOF" }) => {
   const a = tip * 0.35, L = 2.2;
-  const pan = (side: number, label: string, col: string) => { const y = 5.0 - side * Math.sin(a) * L; return <group key={side} position={[side * Math.cos(a) * L, y, 0]}>
+  const pan = (side: number, label: string, col: string) => { const y = 5.0 + side * Math.sin(a) * L; return <group key={side} position={[side * Math.cos(a) * L, y, 0]}>
     <Cyl p={[0, -0.9, 0]} rt={0.02} h={1.8} color="#8a6a1a" line={1} /><Cyl p={[0, -1.85, 0]} rt={1.0} rb={0.75} h={0.18} color="#d8b24a" line={3} />
     <CanvasPlane p={[0, -1.25, 0.05]} s={[1.9, 0.5]} px={[380, 100]} frame={INK} draw={(c, W, H) => { c.fillStyle = col; c.fillRect(0, 0, W, H); c.fillStyle = "#fff"; c.font = "900 54px Inter, Arial"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText(label, W / 2, H / 2 + 3); }} /></group>; };
   return (<group position={p}>
     <Cyl p={[0, 2.5, 0]} rt={0.18} rb={0.3} h={5.0} color="#d8b24a" line={3} /><Cyl p={[0, 0.1, 0]} rt={1.0} h={0.2} color="#8a6a1a" line={3} /><Ball p={[0, 5.15, 0]} r={0.28} color="#ffd23a" />
-    <group position={[0, 5.0, 0]} rotation={[0, 0, -a]}><Box p={[0, 0, 0]} s={[L * 2 + 0.3, 0.16, 0.16]} color="#d8b24a" line={3} /></group>
+    <group position={[0, 5.0, 0]} rotation={[0, 0, a]}><Box p={[0, 0, 0]} s={[L * 2 + 0.3, 0.16, 0.16]} color="#d8b24a" line={3} /></group>
     {pan(-1, left, "#2f6bff")}{pan(1, right, "#e5233a")}
   </group>);
 };

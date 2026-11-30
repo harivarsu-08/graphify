@@ -1,0 +1,5 @@
+[{"t":0.3,"sfx":"whoosh","db":-8},{"t":3.4,"sfx":"click","db":-6},{"t":7.06,"sfx":"pop","db":-6},{"t":9.33,"sfx":"tick","db":-3},
+ {"t":11.0,"sfx":"whoosh","db":-7},{"t":14.6,"sfx":"roll","db":-6},{"t":16.6,"sfx":"pop","db":-4},{"t":20.1,"sfx":"roll","db":-7},
+ {"t":26.7,"sfx":"chime","db":-4},{"t":28.12,"sfx":"impact","db":-10},{"t":28.7,"sfx":"sparkle","db":-6},{"t":33.67,"sfx":"riser","db":-6},
+ {"t":34.48,"sfx":"ding","db":-3},{"t":36.43,"sfx":"impact","db":-4},{"t":37.6,"sfx":"impact","db":-8},{"t":38.95,"sfx":"impact","db":-8},
+ {"t":42.86,"sfx":"stamp","db":-2},{"t":43.98,"sfx":"whoosh","db":-5},{"t":46.1,"sfx":"lock","db":-2},{"t":47.87,"sfx":"click","db":-4},{"t":51.35,"sfx":"stamp","db":-4}]

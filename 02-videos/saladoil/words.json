@@ -1,0 +1,767 @@
+[
+ {
+  "word": "Bayonne",
+  "start": 0.0,
+  "end": 0.51
+ },
+ {
+  "word": "New",
+  "start": 0.51,
+  "end": 0.67
+ },
+ {
+  "word": "Jersey",
+  "start": 0.67,
+  "end": 1.31
+ },
+ {
+  "word": "1963",
+  "start": 1.31,
+  "end": 2.51
+ },
+ {
+  "word": "An",
+  "start": 2.72,
+  "end": 2.81
+ },
+ {
+  "word": "inspector",
+  "start": 2.81,
+  "end": 3.37
+ },
+ {
+  "word": "lowers",
+  "start": 3.37,
+  "end": 3.79
+ },
+ {
+  "word": "a",
+  "start": 3.79,
+  "end": 3.82
+ },
+ {
+  "word": "measuring",
+  "start": 3.82,
+  "end": 4.36
+ },
+ {
+  "word": "rod",
+  "start": 4.36,
+  "end": 4.7
+ },
+ {
+  "word": "into",
+  "start": 4.7,
+  "end": 4.98
+ },
+ {
+  "word": "a",
+  "start": 4.98,
+  "end": 5.02
+ },
+ {
+  "word": "giant",
+  "start": 5.02,
+  "end": 5.55
+ },
+ {
+  "word": "storage",
+  "start": 5.55,
+  "end": 6.05
+ },
+ {
+  "word": "tank",
+  "start": 6.05,
+  "end": 6.58
+ },
+ {
+  "word": "It",
+  "start": 6.58,
+  "end": 6.69
+ },
+ {
+  "word": "comes",
+  "start": 6.69,
+  "end": 6.95
+ },
+ {
+  "word": "up",
+  "start": 6.95,
+  "end": 7.06
+ },
+ {
+  "word": "slick",
+  "start": 7.06,
+  "end": 7.54
+ },
+ {
+  "word": "with",
+  "start": 7.54,
+  "end": 7.67
+ },
+ {
+  "word": "oil",
+  "start": 7.67,
+  "end": 8.23
+ },
+ {
+  "word": "so",
+  "start": 8.23,
+  "end": 8.38
+ },
+ {
+  "word": "he",
+  "start": 8.38,
+  "end": 8.49
+ },
+ {
+  "word": "logs",
+  "start": 8.49,
+  "end": 8.81
+ },
+ {
+  "word": "the",
+  "start": 8.81,
+  "end": 8.91
+ },
+ {
+  "word": "tank",
+  "start": 8.91,
+  "end": 9.19
+ },
+ {
+  "word": "as",
+  "start": 9.19,
+  "end": 9.33
+ },
+ {
+  "word": "full",
+  "start": 9.33,
+  "end": 9.8
+ },
+ {
+  "word": "and",
+  "start": 9.8,
+  "end": 9.94
+ },
+ {
+  "word": "moves",
+  "start": 9.94,
+  "end": 10.24
+ },
+ {
+  "word": "on",
+  "start": 10.24,
+  "end": 10.57
+ },
+ {
+  "word": "He",
+  "start": 10.69,
+  "end": 10.82
+ },
+ {
+  "word": "never",
+  "start": 10.82,
+  "end": 11.21
+ },
+ {
+  "word": "sees",
+  "start": 11.21,
+  "end": 11.66
+ },
+ {
+  "word": "what",
+  "start": 11.66,
+  "end": 11.81
+ },
+ {
+  "word": "lies",
+  "start": 11.81,
+  "end": 12.11
+ },
+ {
+  "word": "beneath",
+  "start": 12.11,
+  "end": 12.67
+ },
+ {
+  "word": "Tino",
+  "start": 12.83,
+  "end": 13.1
+ },
+ {
+  "word": "De",
+  "start": 13.1,
+  "end": 13.3
+ },
+ {
+  "word": "Angelis",
+  "start": 13.3,
+  "end": 13.82
+ },
+ {
+  "word": "has",
+  "start": 13.82,
+  "end": 14.04
+ },
+ {
+  "word": "filled",
+  "start": 14.04,
+  "end": 14.32
+ },
+ {
+  "word": "his",
+  "start": 14.32,
+  "end": 14.54
+ },
+ {
+  "word": "tanks",
+  "start": 14.54,
+  "end": 14.83
+ },
+ {
+  "word": "with",
+  "start": 14.83,
+  "end": 14.97
+ },
+ {
+  "word": "water",
+  "start": 14.97,
+  "end": 15.51
+ },
+ {
+  "word": "and",
+  "start": 15.51,
+  "end": 15.64
+ },
+ {
+  "word": "floated",
+  "start": 15.64,
+  "end": 16.14
+ },
+ {
+  "word": "a",
+  "start": 16.14,
+  "end": 16.17
+ },
+ {
+  "word": "thin",
+  "start": 16.17,
+  "end": 16.59
+ },
+ {
+  "word": "layer",
+  "start": 16.59,
+  "end": 16.95
+ },
+ {
+  "word": "of",
+  "start": 16.95,
+  "end": 17.09
+ },
+ {
+  "word": "vegetable",
+  "start": 17.09,
+  "end": 17.63
+ },
+ {
+  "word": "oil",
+  "start": 17.63,
+  "end": 17.86
+ },
+ {
+  "word": "on",
+  "start": 17.86,
+  "end": 18.03
+ },
+ {
+  "word": "top",
+  "start": 18.03,
+  "end": 18.41
+ },
+ {
+  "word": "By",
+  "start": 18.62,
+  "end": 18.74
+ },
+ {
+  "word": "most",
+  "start": 18.74,
+  "end": 19.05
+ },
+ {
+  "word": "accounts",
+  "start": 19.05,
+  "end": 19.64
+ },
+ {
+  "word": "hidden",
+  "start": 19.76,
+  "end": 20.1
+ },
+ {
+  "word": "pipes",
+  "start": 20.1,
+  "end": 20.46
+ },
+ {
+  "word": "shuffle",
+  "start": 20.46,
+  "end": 20.9
+ },
+ {
+  "word": "the",
+  "start": 20.9,
+  "end": 21.0
+ },
+ {
+  "word": "real",
+  "start": 21.0,
+  "end": 21.46
+ },
+ {
+  "word": "oil",
+  "start": 21.46,
+  "end": 21.72
+ },
+ {
+  "word": "between",
+  "start": 21.72,
+  "end": 22.12
+ },
+ {
+  "word": "tanks",
+  "start": 22.12,
+  "end": 22.6
+ },
+ {
+  "word": "to",
+  "start": 22.6,
+  "end": 22.71
+ },
+ {
+  "word": "stay",
+  "start": 22.71,
+  "end": 23.01
+ },
+ {
+  "word": "ahead",
+  "start": 23.01,
+  "end": 23.27
+ },
+ {
+  "word": "of",
+  "start": 23.27,
+  "end": 23.38
+ },
+ {
+  "word": "the",
+  "start": 23.38,
+  "end": 23.45
+ },
+ {
+  "word": "next",
+  "start": 23.45,
+  "end": 23.77
+ },
+ {
+  "word": "inspection",
+  "start": 23.77,
+  "end": 24.45
+ },
+ {
+  "word": "On",
+  "start": 24.59,
+  "end": 24.77
+ },
+ {
+  "word": "paper",
+  "start": 24.77,
+  "end": 25.39
+ },
+ {
+  "word": "he",
+  "start": 25.39,
+  "end": 25.6
+ },
+ {
+  "word": "owns",
+  "start": 25.6,
+  "end": 25.91
+ },
+ {
+  "word": "a",
+  "start": 25.91,
+  "end": 25.96
+ },
+ {
+  "word": "mountain",
+  "start": 25.96,
+  "end": 26.65
+ },
+ {
+  "word": "of",
+  "start": 26.65,
+  "end": 26.79
+ },
+ {
+  "word": "salad",
+  "start": 26.79,
+  "end": 27.17
+ },
+ {
+  "word": "oil",
+  "start": 27.17,
+  "end": 27.52
+ },
+ {
+  "word": "He",
+  "start": 27.65,
+  "end": 27.73
+ },
+ {
+  "word": "borrows",
+  "start": 27.73,
+  "end": 28.12
+ },
+ {
+  "word": "against",
+  "start": 28.12,
+  "end": 28.51
+ },
+ {
+  "word": "it",
+  "start": 28.51,
+  "end": 28.69
+ },
+ {
+  "word": "pours",
+  "start": 28.69,
+  "end": 29.1
+ },
+ {
+  "word": "the",
+  "start": 29.1,
+  "end": 29.19
+ },
+ {
+  "word": "money",
+  "start": 29.19,
+  "end": 29.5
+ },
+ {
+  "word": "into",
+  "start": 29.5,
+  "end": 29.68
+ },
+ {
+  "word": "commodity",
+  "start": 29.68,
+  "end": 30.21
+ },
+ {
+  "word": "futures",
+  "start": 30.21,
+  "end": 30.9
+ },
+ {
+  "word": "and",
+  "start": 30.9,
+  "end": 31.05
+ },
+ {
+  "word": "keeps",
+  "start": 31.05,
+  "end": 31.41
+ },
+ {
+  "word": "the",
+  "start": 31.41,
+  "end": 31.51
+ },
+ {
+  "word": "lie",
+  "start": 31.51,
+  "end": 31.85
+ },
+ {
+  "word": "alive",
+  "start": 31.85,
+  "end": 32.39
+ },
+ {
+  "word": "Then",
+  "start": 32.66,
+  "end": 33.18
+ },
+ {
+  "word": "the",
+  "start": 33.18,
+  "end": 33.28
+ },
+ {
+  "word": "market",
+  "start": 33.28,
+  "end": 33.67
+ },
+ {
+  "word": "turns",
+  "start": 33.67,
+  "end": 34.36
+ },
+ {
+  "word": "and",
+  "start": 34.36,
+  "end": 34.48
+ },
+ {
+  "word": "margin",
+  "start": 34.48,
+  "end": 34.87
+ },
+ {
+  "word": "calls",
+  "start": 34.87,
+  "end": 35.18
+ },
+ {
+  "word": "he",
+  "start": 35.18,
+  "end": 35.29
+ },
+ {
+  "word": "can't",
+  "start": 35.29,
+  "end": 35.62
+ },
+ {
+  "word": "cover",
+  "start": 35.62,
+  "end": 36.03
+ },
+ {
+  "word": "bring",
+  "start": 36.03,
+  "end": 36.43
+ },
+ {
+  "word": "everything",
+  "start": 36.43,
+  "end": 36.95
+ },
+ {
+  "word": "down",
+  "start": 36.95,
+  "end": 37.38
+ },
+ {
+  "word": "Brokerage",
+  "start": 37.49,
+  "end": 37.97
+ },
+ {
+  "word": "firms",
+  "start": 37.97,
+  "end": 38.34
+ },
+ {
+  "word": "fail",
+  "start": 38.34,
+  "end": 38.83
+ },
+ {
+  "word": "banks",
+  "start": 38.95,
+  "end": 39.27
+ },
+ {
+  "word": "take",
+  "start": 39.27,
+  "end": 39.5
+ },
+ {
+  "word": "heavy",
+  "start": 39.5,
+  "end": 39.84
+ },
+ {
+  "word": "losses",
+  "start": 39.84,
+  "end": 40.6
+ },
+ {
+  "word": "and",
+  "start": 40.6,
+  "end": 40.73
+ },
+ {
+  "word": "American",
+  "start": 40.73,
+  "end": 41.11
+ },
+ {
+  "word": "Express",
+  "start": 41.11,
+  "end": 41.84
+ },
+ {
+  "word": "whose",
+  "start": 41.84,
+  "end": 42.08
+ },
+ {
+  "word": "warehouse",
+  "start": 42.08,
+  "end": 42.59
+ },
+ {
+  "word": "unit",
+  "start": 42.59,
+  "end": 42.86
+ },
+ {
+  "word": "vouched",
+  "start": 42.86,
+  "end": 43.24
+ },
+ {
+  "word": "for",
+  "start": 43.24,
+  "end": 43.36
+ },
+ {
+  "word": "the",
+  "start": 43.36,
+  "end": 43.5
+ },
+ {
+  "word": "oil",
+  "start": 43.5,
+  "end": 43.98
+ },
+ {
+  "word": "pays",
+  "start": 43.98,
+  "end": 44.38
+ },
+ {
+  "word": "dearly",
+  "start": 44.38,
+  "end": 44.95
+ },
+ {
+  "word": "De",
+  "start": 45.05,
+  "end": 45.23
+ },
+ {
+  "word": "Angelis",
+  "start": 45.23,
+  "end": 45.74
+ },
+ {
+  "word": "goes",
+  "start": 45.74,
+  "end": 46.0
+ },
+ {
+  "word": "to",
+  "start": 46.0,
+  "end": 46.09
+ },
+ {
+  "word": "prison",
+  "start": 46.09,
+  "end": 46.64
+ },
+ {
+  "word": "Nobody",
+  "start": 46.77,
+  "end": 47.25
+ },
+ {
+  "word": "was",
+  "start": 47.25,
+  "end": 47.44
+ },
+ {
+  "word": "fooled",
+  "start": 47.44,
+  "end": 47.73
+ },
+ {
+  "word": "by",
+  "start": 47.73,
+  "end": 47.87
+ },
+ {
+  "word": "genius",
+  "start": 47.87,
+  "end": 48.57
+ },
+ {
+  "word": "They",
+  "start": 48.7,
+  "end": 48.8
+ },
+ {
+  "word": "simply",
+  "start": 48.8,
+  "end": 49.2
+ },
+ {
+  "word": "trusted",
+  "start": 49.2,
+  "end": 49.7
+ },
+ {
+  "word": "the",
+  "start": 49.7,
+  "end": 49.78
+ },
+ {
+  "word": "top",
+  "start": 49.78,
+  "end": 50.1
+ },
+ {
+  "word": "of",
+  "start": 50.1,
+  "end": 50.21
+ },
+ {
+  "word": "the",
+  "start": 50.21,
+  "end": 50.3
+ },
+ {
+  "word": "tank",
+  "start": 50.3,
+  "end": 50.84
+ },
+ {
+  "word": "and",
+  "start": 50.84,
+  "end": 51.07
+ },
+ {
+  "word": "never",
+  "start": 51.07,
+  "end": 51.35
+ },
+ {
+  "word": "checked",
+  "start": 51.35,
+  "end": 51.63
+ },
+ {
+  "word": "the",
+  "start": 51.63,
+  "end": 51.71
+ },
+ {
+  "word": "bottom",
+  "start": 51.71,
+  "end": 52.14
+ }
+]

@@ -1,0 +1,5 @@
+[{"t":5.45,"sfx":"click","db":-3},{"t":8.4,"sfx":"heart","db":-4},{"t":11.44,"sfx":"pop","db":-4},{"t":12.15,"sfx":"stamp","db":-2},
+ {"t":14.6,"sfx":"lock","db":-4},{"t":18.92,"sfx":"stamp","db":-2},{"t":23.05,"sfx":"click","db":-3},{"t":23.75,"sfx":"draw","db":-6},
+ {"t":27.5,"sfx":"whoosh","db":-6},{"t":31.06,"sfx":"slash","db":-6},{"t":35.0,"sfx":"ding","db":-4},{"t":36.06,"sfx":"success","db":-4},
+ {"t":36.9,"sfx":"whoosh","db":-4},{"t":38.5,"sfx":"sparkle","db":-4},{"t":42.65,"sfx":"impact","db":-8},{"t":44.56,"sfx":"pop","db":-4},
+ {"t":49.4,"sfx":"swing","db":-5},{"t":51.6,"sfx":"impact","db":-8},{"t":52.4,"sfx":"chime","db":-4}]

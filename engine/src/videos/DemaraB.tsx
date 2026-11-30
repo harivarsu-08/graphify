@@ -26,7 +26,7 @@ export const S9 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={K9} />
     <SteelCorridor t={t} f={f} />
-    <WallDoor z={-4} W={14} kind="plain" a="#9aa4ae" b="#9aa4ae" door={{ x: 1.2, w: 2.6, h: 4.2 }} base="#3a4654" />
+    <WallDoor z={-4} W={14} kind="plain" a="#3a5ac0" b="#3a5ac0" door={{ x: 1.2, w: 2.6, h: 4.2 }} base="#141650" />
     <Box p={[1.2, 2.4, -8.6]} s={[4, 4.8, 0.2]} color="#f2fbff" line={2} /><Glow p={[1.2, 2.4, -5]} r={3.4} color="rgba(220,255,250,1)" o={0.3 + 0.5 * push} />
     {[-1, 1].map((s) => <group key={s} position={[1.2 + s * 1.3, 0, -3.95]} rotation={[0, s * -push * 1.35, 0]}><Box p={[-s * 0.65, 2.1, 0]} s={[1.3, 4.2, 0.12]} color="#cfe0e8" line={3} /><Cyl p={[-s * 0.65, 3.0, 0.07]} rt={0.28} h={0.04} color="#9fd4ff" line={2} rot={[Math.PI / 2, 0, 0]} /></group>)}
     <CanvasPlane p={[1.2, 4.8, -3.85]} s={[3.2, 0.5]} px={[640, 100]} frame={INK} draw={(c, W, H) => { c.fillStyle = "#c0261c"; c.fillRect(0, 0, W, H); c.fillStyle = "#fff"; c.font = "900 54px Inter, Arial"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("OPERATING ROOM", W / 2, H / 2 + 3); }} />
@@ -42,9 +42,9 @@ const K10: Key[] = [
 ];
 export const OR: React.FC<{ t: number; f: number }> = ({ t, f }) => (<>
   <Lights warm="#e8fff8" />
-  <Floor kind="tile" a="#cfe0e0" b="#c0d4d4" unit={1.0} w={24} d={22} />
-  <WallDoor z={-7} W={24} kind="plain" a="#7fc8b0" b="#76bea6" base="#3a6a5a" />
-  <SideWall x={-7} kind="plain" a="#7fc8b0" b="#76bea6" /><SideWall x={7} kind="plain" a="#7fc8b0" b="#76bea6" />
+  <Floor kind="tile" a="#1f6f8a" b="#1a6680" unit={1.0} w={24} d={22} />
+  <WallDoor z={-7} W={24} kind="plain" a="#14a88a" b="#12a084" base="#0a4a40" />
+  <SideWall x={-7} kind="plain" a="#14a88a" b="#12a084" /><SideWall x={7} kind="plain" a="#14a88a" b="#12a084" />
   <OpLamp p={[0, 5.4, -2.2]} /><Shaft p={[0, 3.6, -2.2]} s={[3.2, 4]} color="255,255,230" o={0.22} />
   <Monitor2 p={[3.2, 2.6, -3.6]} t={t} bpm={88} rot={[0, -0.4, 0]} />
   <Box p={[-5.2, 1.6, -6.4]} s={[2.6, 3.2, 1.0]} color="#e8eef2" line={3} />{[0.8, 1.8, 2.8].map((y) => <Box key={y} p={[-5.2, y, -5.88]} s={[2.4, 0.04, 0.04]} color={INK} line={1} />)}
@@ -86,9 +86,9 @@ export const S11 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={K11} />
     <Lights warm="#e8fff8" />
-    <Floor kind="tile" a="#cfe0e0" b="#c0d4d4" unit={1.0} w={30} d={22} />
-    <WallDoor z={-7} W={30} kind="plain" a="#e8eef2" b="#e0e6ea" base="#7fc8b0" />
-    <SideWall x={-8} kind="plain" a="#e8eef2" b="#e0e6ea" /><SideWall x={8} kind="plain" a="#e8eef2" b="#e0e6ea" />
+    <Floor kind="tile" a="#1c2a6e" b="#22327a" unit={1.0} w={30} d={22} />
+    <WallDoor z={-7} W={30} kind="plain" a="#2f5cd0" b="#2a56c8" base="#141650" />
+    <SideWall x={-8} kind="plain" a="#2f5cd0" b="#2a56c8" /><SideWall x={8} kind="plain" a="#2f5cd0" b="#2a56c8" />
     <Box p={[0, 6.0, -6.85]} s={[5.4, 2.0, 0.1]} color="#1f3a2a" line={3} />
     <CanvasPlane p={[0, 6.0, -6.78]} s={[5.2, 1.8]} px={[520, 180]} draw={(c, W, H) => { c.fillStyle = "#1f3a2a"; c.fillRect(0, 0, W, H); c.fillStyle = "#f2f2e0"; c.font = "800 40px Inter, Arial"; c.textAlign = "left"; c.fillText("SURGERIES", 24, 60); c.fillText("LOST", 24, 140); c.font = "900 72px Georgia, serif"; c.fillStyle = "#2fe86a"; c.fillText(String(n), 340, 68); c.fillStyle = "#f2f2e0"; c.fillText("0", 340, 148); }} />
     <Clock p={[-5.6, 6.0, -6.8]} r={0.8} t={t} speed={60} />
@@ -114,9 +114,9 @@ export const S12 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={K12} fovKick={[38.51]} />
     <Lights warm="#fff0d0" />
-    <Floor kind="plank" a="#8a929c" b="#7e8690" unit={1.1} w={30} d={24} />
-    <Stars p={[0, 22, -40]} s={[120, 50]} t={t} top="#3a6ab0" bottom="#c8e0ff" n={0} />
-    <Box p={[0, 3, -6]} s={[16, 6, 0.4]} color="#9aa4ae" line={4} />
+    <Floor kind="plank" a="#b07444" b="#a26a3c" unit={1.1} w={30} d={24} />
+    <Stars p={[0, 22, -40]} s={[120, 50]} t={t} top="#141650" bottom="#4a7ae0" n={40} />
+    <Box p={[0, 3, -6]} s={[16, 6, 0.4]} color="#2a3a8a" line={4} />
     <CanvasPlane p={[0, 4.6, -5.75]} s={[9, 1.4]} px={[900, 140]} draw={(c, W, H) => { const k = 9; for (let i = 0; i < k; i++) { c.fillStyle = ["#e5233a", "#fff", "#e5233a"][i % 3]; c.fillRect(i * W / k, 0, W / k, H); } c.fillStyle = INK; c.font = "900 60px Inter, Arial"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("WELCOME HOME, HERO", W / 2, H / 2 + 3); }} />
     <Box p={[0, 0.3, -2]} s={[5, 0.6, 3]} color="#7a1632" line={3} />
     {reps.map(([x, z], i) => { const fl = Math.sin(f * 0.9 + i * 2.1) > 0.75; return <React.Fragment key={i}><Person p={[x, 0, z]} h={3.2} look={crowd[(i + 4) % 8]} f={f + i * 5} pose={{ mood: "grin", lookX: x > 0 ? -1 : 1, flip: x > 0, armR: [0.14, 0.62], armRK: 1, nerv: 0 }} />
@@ -132,8 +132,8 @@ export const S12 = ({ t, f }: Ctx) => {
 
 /* ============ S13 39.15 – 42.0  "That fame is his undoing, because it reaches people" (snowy New Brunswick street) ============ */
 const K13: Key[] = [
-  { t: 39.1, pos: [-2.4, 2.6, 9.6], look: [-0.6, 1.8, -1.0], fov: 56 },
-  { t: 42.1, pos: [1.2, 2.6, 8.2], look: [1.4, 1.9, -1.6], fov: 52 },
+  { t: 39.1, pos: [-1.6, 2.4, 8.0], look: [-0.4, 1.7, -1.0], fov: 56 },
+  { t: 42.1, pos: [1.6, 2.4, 7.0], look: [1.6, 1.8, -1.2], fov: 52 },
 ];
 export const S13 = ({ t, f }: Ctx) => {
   const thr = seg(t, 40.3, 40.8, E.linear), pick = seg(t, 41.0, 41.3, io), read = (i: number) => seg(t, 41.4 + i * 0.15, 41.7 + i * 0.15, E.out(E.back(2)));
@@ -141,8 +141,8 @@ export const S13 = ({ t, f }: Ctx) => {
   const paper: V3 = [lerp(-1.4, porch[0], thr), lerp(1.6, porch[1] + 0.1, thr) + Math.sin(thr * Math.PI) * 1.4, lerp(0.9, porch[2], thr)];
   return (<>
     <Cam t={t} keys={K13} />
-    <Lights warm="#e8f0ff" />
-    <Stars p={[0, 22, -50]} s={[150, 70]} t={t} top="#6a8ab8" bottom="#dfe8f4" n={0} />
+    <Lights warm="#ffe0c0" />
+    <Stars p={[0, 22, -50]} s={[150, 70]} t={t} top="#2a2a7a" bottom="#ff9a6a" n={40} />
     <Surface p={[0, 0, -10]} s={[60, 40]} rot={[-Math.PI / 2, 0, 0]} kind="tile" a="#f2f6fa" b="#e6ecf2" unit={2} />
     <Box p={[0, 0.01, 2.6]} s={[60, 0.02, 2.4]} color="#b8c0c8" line={1} />
     {/* houses with snowy roofs */}
@@ -210,16 +210,17 @@ export const S15 = ({ t, f }: Ctx) => {
   const salute = seg(t, 46.4, 46.6) * (1 - seg(t, 47.4, 47.6)), cuffs = seg(t, 46.94, 47.2);
   return (<>
     <Cam t={t} keys={K15} />
-    <Lights warm="#dfe8ff" />
-    <Stars p={[0, 26, -80]} s={[220, 80]} t={t} top="#5a6a8a" bottom="#c8d4e0" n={0} />
-    <Sea y={-1.0} t={t} color="#3a5a7a" />
+    <Lights warm="#ffd0a0" />
+    <Stars p={[0, 26, -80]} s={[220, 80]} t={t} top="#141650" bottom="#ff8a4a" n={30} />
+    <Glow p={[30, 6, -78]} r={18} color="rgba(255,150,70,1)" o={0.8} />
+    <Sea y={-1.0} t={t} color="#1f4fb0" />
     <Surface p={[0, 0, 2.4]} s={[30, 6]} rot={[-Math.PI / 2, 0, 0]} kind="plank" a="#8a6a4a" b="#7e5e40" unit={1.0} />
     <Box p={[0, -0.5, 2.4]} s={[30, 1, 6]} color="#5a4a3a" line={3} />
     {[-10, -5, 5, 10].map((x) => <Cyl key={x} p={[x, 0.5, 5.2]} rt={0.25} h={1} color="#3a3a4a" line={2} />)}
     {/* ship hull */}
-    <Box p={[-4, 2.2, -4.6]} s={[22, 6.4, 4]} color="#7e8894" line={4} /><Box p={[-4, 5.6, -4.6]} s={[22.2, 0.3, 4.2]} color="#c9d0d8" line={2} />
-    <CanvasPlane p={[-9, 3.0, -2.58]} s={[3, 2]} px={[300, 200]} draw={(c, W, H) => { c.fillStyle = "#7e8894"; c.fillRect(0, 0, W, H); c.fillStyle = "#f2f4f8"; c.font = "900 140px Inter, Arial"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("218", W / 2, H / 2 + 6); }} />
-    <Box p={[-4, 8, -5.6]} s={[8, 4.4, 3]} color="#9aa4ae" line={4} /><Cyl p={[-3, 12, -5.6]} rt={0.14} h={6} color="#7e8894" line={2} />
+    <Box p={[-4, 2.2, -4.6]} s={[22, 6.4, 4]} color="#3a4a8a" line={4} /><Box p={[-4, 0.3, -2.58]} s={[22, 0.6, 0.04]} color="#e5233a" line={2} /><Box p={[-4, 5.6, -4.6]} s={[22.2, 0.3, 4.2]} color="#c9d0d8" line={2} />
+    <CanvasPlane p={[-9, 3.0, -2.58]} s={[3, 2]} px={[300, 200]} draw={(c, W, H) => { c.fillStyle = "#3a4a8a"; c.fillRect(0, 0, W, H); c.fillStyle = "#f2f4f8"; c.font = "900 140px Inter, Arial"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("218", W / 2, H / 2 + 6); }} />
+    <Box p={[-4, 8, -5.6]} s={[8, 4.4, 3]} color="#6f86c0" line={4} /><Cyl p={[-3, 12, -5.6]} rt={0.14} h={6} color="#7e8894" line={2} />
     {/* gangplank from the deck down to the dock */}
     <group position={[-2.6, 1.24, -0.8]} rotation={[0, -0.611, 0]}><group rotation={[0, 0, -0.489]}><Box p={[0, 0, 0]} s={[5.8, 0.12, 1.3]} color="#8a6a3a" line={3} />{[-2.4, -0.8, 0.8, 2.4].map((x) => <Box key={x} p={[x, 0.08, 0]} s={[0.08, 0.05, 1.3]} color="#5a3a1a" line={1} />)}</group></group>
     <Person p={[-6.4, 2.6, -2.4]} h={3.2} look={sailor(6)} f={f} pose={{ mood: "deadpan", lookX: 1, armR: salute > 0 ? [0.12, 0.84] : undefined, armRK: salute }} />
@@ -258,8 +259,8 @@ export const S16 = ({ t, f }: Ctx) => {
 
 /* ============ S17 50.0 – 54.6  "He just understood that people trust confidence long before they ask for proof." ============ */
 const K17: Key[] = [
-  { t: 49.9, pos: [0.0, 3.4, 11.6], look: [0.0, 2.8, -2.0], fov: 56 },
-  { t: 54.7, pos: [0.4, 3.2, 10.2], look: [0.2, 2.8, -2.0], fov: 56 },
+  { t: 49.9, pos: [-0.6, 3.0, 9.8], look: [-0.2, 2.6, -2.4], fov: 58 },
+  { t: 54.7, pos: [0.0, 3.0, 8.8], look: [0.0, 2.6, -2.4], fov: 58 },
 ];
 export const S17 = ({ t, f }: Ctx) => {
   const tip = seg(t, 51.6, 52.4, E.out(E.back(1.4))), clap = (i: number) => t > 51.0 + i * 0.12 ? Math.abs(Math.sin(f * 0.6 + i)) : 0, proof = seg(t, 53.8, 54.0);

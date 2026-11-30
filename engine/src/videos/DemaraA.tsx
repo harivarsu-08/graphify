@@ -20,31 +20,32 @@ export const sailor = (i: number): Look => ({ ...crowd[i % 8], outfit: "shirt", 
 
 /* ---------- destroyer deck (shared) ---------- */
 export const Deck: React.FC<{ t: number; f: number; door?: number; roll?: boolean }> = ({ t, f, door = 0, roll = true }) => (<>
-  <Lights warm="#dfe8ff" />
-  <Stars p={[0, 30, -90]} s={[260, 90]} t={t} top="#4a5a7a" bottom="#b8c4d4" n={0} />
-  <Cloud p={[-30, 22, -80]} s={5} color="#d8dee8" /><Cloud p={[24, 26, -84]} s={6} color="#cfd6e2" /><Cloud p={[2, 18, -76]} s={4} color="#e4e8f0" />
-  <Box p={[-60, 1.5, -95]} s={[40, 6, 4]} color="#6a7a6a" line={2} /><Box p={[50, 2.5, -95]} s={[30, 8, 4]} color="#5a6a5a" line={2} />
+  <Lights warm="#ffd8b0" />
+  <Stars p={[0, 30, -90]} s={[260, 90]} t={t} top="#141650" bottom="#ff9a5a" n={30} />
+  <Glow p={[-40, 6, -88]} r={22} color="rgba(255,150,70,1)" o={0.8} /><Ball p={[-40, 5, -92]} r={6} color="#ffd27a" ink={0} />
+  <Cloud p={[-30, 22, -80]} s={5} color="#ffb8a0" /><Cloud p={[24, 26, -84]} s={6} color="#f0a0b8" /><Cloud p={[2, 18, -76]} s={4} color="#ffd0b0" />
+  <Box p={[-60, 1.5, -95]} s={[40, 6, 4]} color="#3a2a5a" line={2} /><Box p={[50, 2.5, -95]} s={[30, 8, 4]} color="#2a2050" line={2} />
   <Sea y={-3} t={t} />
   <group rotation={[0, 0, roll ? Math.sin(t * 0.7) * 0.012 : 0]}>
-    <Surface p={[0, 0, 0]} s={[34, 12]} rot={[-Math.PI / 2, 0, 0]} kind="plank" a="#8a929c" b="#7e8690" unit={1.1} />
-    <Box p={[0, -1.6, 0]} s={[34, 3.2, 12.2]} color="#6e7882" line={4} />
+    <Surface p={[0, 0, 0]} s={[34, 12]} rot={[-Math.PI / 2, 0, 0]} kind="plank" a="#b07444" b="#a26a3c" unit={1.1} />
+    <Box p={[0, -1.6, 0]} s={[34, 3.2, 12.2]} color="#2a3a6a" line={4} /><Box p={[0, 0.02, 5.6]} s={[34, 0.04, 0.3]} color="#e5233a" line={1} />
     {/* railing along the front edge and the far side */}
     {Array.from({ length: 18 }, (_, i) => <Cyl key={i} p={[-16 + i * 1.9, 0.55, 5.9]} rt={0.05} h={1.1} color="#c9d0d8" line={1} />)}
     <Box p={[0, 1.1, 5.9]} s={[34, 0.07, 0.07]} color="#c9d0d8" line={1} /><Box p={[0, 0.6, 5.9]} s={[34, 0.05, 0.05]} color="#c9d0d8" line={1} />
     {/* superstructure with a real hatch at x=-3 */}
-    <Box p={[-7.0, 3.0, -4.2]} s={[6.6, 6.0, 0.4]} color="#9aa4ae" line={4} /><Box p={[1.6, 3.0, -4.2]} s={[6.8, 6.0, 0.4]} color="#9aa4ae" line={4} /><Box p={[-3.0, 5.15, -4.2]} s={[1.4, 1.7, 0.4]} color="#9aa4ae" line={4} />
+    <Box p={[-7.0, 3.0, -4.2]} s={[6.6, 6.0, 0.4]} color="#6f86c0" line={4} /><Box p={[1.6, 3.0, -4.2]} s={[6.8, 6.0, 0.4]} color="#6f86c0" line={4} /><Box p={[-3.0, 5.15, -4.2]} s={[1.4, 1.7, 0.4]} color="#6f86c0" line={4} /><Box p={[-3.0, 0.25, -3.98]} s={[15.4, 0.5, 0.05]} color="#e5233a" line={2} />
     <Box p={[-3.0, 2.2, -5.6]} s={[1.6, 4.4, 0.2]} color="#3a4654" line={2} />
-    <Door p={[-3.0, 0, -4.0]} w={1.4} h={4.3} color="#7e8894" open={door} />
-    <Box p={[-2.2, 8.0, -5.0]} s={[7, 4, 3.4]} color="#a8b2bc" line={4} />
-    {[-4.6, -3.0, -1.4, 0.2].map((x) => <Box key={x} p={[x, 8.6, -3.25]} s={[1.0, 0.7, 0.05]} color="#2a3a4a" line={2} />)}
+    <Door p={[-3.0, 0, -4.0]} w={1.4} h={4.3} color="#e5233a" open={door} />
+    <Box p={[-2.2, 8.0, -5.0]} s={[7, 4, 3.4]} color="#8aa0d4" line={4} />
+    {[-4.6, -3.0, -1.4, 0.2].map((x) => <React.Fragment key={x}><Box p={[x, 8.6, -3.25]} s={[1.0, 0.7, 0.05]} color="#ffd88a" line={2} /><Glow p={[x, 8.6, -3.0]} r={0.9} color="rgba(255,210,130,1)" o={0.45} /></React.Fragment>)}
     <Cyl p={[-2.2, 13.5, -5]} rt={0.15} h={7} color="#7e8894" line={2} /><Box p={[-2.2, 15.6, -5]} s={[3.2, 0.14, 0.14]} color="#7e8894" line={2} />
     <Box p={[-2.2, 16.4, -5]} s={[1.6, 0.6, 0.12]} rot={[0, f * 0.05, 0]} color="#c9d0d8" line={2} />
     <CanvasPlane p={[-1.1, 15.0, -5]} s={[1.4, 0.9]} px={[140, 90]} frame={INK} draw={(c, W, H) => { c.fillStyle = "#fff"; c.fillRect(0, 0, W, H); c.fillStyle = "#e5233a"; c.fillRect(W / 2 - 12, 10, 24, H - 20); c.fillRect(W / 2 - 34, H / 2 - 12, 68, 24); }} />
-    <Cyl p={[3.4, 9.2, -5.6]} rt={1.0} rb={1.2} h={4.4} color="#5a6470" line={3} /><Box p={[3.4, 11.5, -5.6]} s={[2.2, 0.4, 2.2]} color="#2a2a3a" line={2} />
-    <CanvasPlane p={[1.6, 4.4, -3.98]} s={[4.2, 0.8]} px={[420, 80]} draw={(c, W, H) => { c.fillStyle = "#9aa4ae"; c.fillRect(0, 0, W, H); c.fillStyle = "#f2f4f8"; c.font = "900 46px Inter, Arial"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("HMCS CAYUGA  218", W / 2, H / 2 + 2); }} />
+    <Cyl p={[3.4, 9.2, -5.6]} rt={1.0} rb={1.2} h={4.4} color="#2a2f4a" line={3} /><Cyl p={[3.4, 10.4, -5.6]} rt={1.02} h={0.5} color="#e5233a" line={2} /><Box p={[3.4, 11.5, -5.6]} s={[2.2, 0.4, 2.2]} color="#2a2a3a" line={2} />
+    <CanvasPlane p={[1.6, 4.4, -3.98]} s={[4.2, 0.8]} px={[420, 80]} draw={(c, W, H) => { c.fillStyle = "#6f86c0"; c.fillRect(0, 0, W, H); c.fillStyle = "#f2f4f8"; c.font = "900 46px Inter, Arial"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("HMCS CAYUGA  218", W / 2, H / 2 + 2); }} />
     <Buoy p={[-5.4, 2.6, -3.95]} /><Buoy p={[4.0, 2.6, -3.95]} />
     {/* gun turret, crates, rope */}
-    <group position={[9.5, 0, -1.5]}><Box p={[0, 1.1, 0]} s={[3.2, 2.2, 3.0]} color="#8a949e" line={4} /><Cyl p={[0, 2.4, 0]} rt={1.3} h={0.5} color="#7e8894" line={3} />{[-0.4, 0.4].map((z) => <Cyl key={z} p={[2.8, 1.5, z]} rt={0.14} h={3.4} color="#5a6470" line={2} rot={[0, 0, Math.PI / 2]} />)}</group>
+    <group position={[9.5, 0, -1.5]}><Box p={[0, 1.1, 0]} s={[3.2, 2.2, 3.0]} color="#5a72b0" line={4} /><Cyl p={[0, 2.4, 0]} rt={1.3} h={0.5} color="#4a62a0" line={3} />{[-0.4, 0.4].map((z) => <Cyl key={z} p={[2.8, 1.5, z]} rt={0.14} h={3.4} color="#5a6470" line={2} rot={[0, 0, Math.PI / 2]} />)}</group>
     <Box p={[-11.5, 0.6, -2.5]} s={[1.6, 1.2, 1.2]} color="#7a6a3a" line={3} /><Box p={[-11.3, 1.6, -2.5]} s={[1.2, 0.8, 1.0]} color="#8a7a4a" line={3} />
     <Cyl p={[6.0, 0.15, 3.6]} rt={0.7} h={0.3} color="#c9a46a" line={2} /><Cyl p={[6.0, 0.35, 3.6]} rt={0.5} h={0.12} color="#b8935a" line={2} />
     <Cyl p={[-8.0, 0.4, 4.6]} rt={0.25} h={0.8} color="#3a3a4a" line={2} /><Cyl p={[8.0, 0.4, 4.6]} rt={0.25} h={0.8} color="#3a3a4a" line={2} />
@@ -106,7 +107,7 @@ export const S3 = ({ t, f }: Ctx) => {
     <Cam t={t} keys={K3} fovKick={[8.56]} />
     <Deck t={t} f={f} door={1} />
     <Team x={2.0} z={2.6} f={f} k={0} d={0} mv={false} rest={1} />
-    <Box p={[-1.6, 5, -2.6]} s={[40, 20, 0.1]} color="#05070f" line={0} />
+    <Box p={[-1.6, 5, -2.6]} s={[40, 20, 0.1]} color="#0a0c30" line={0} />
     <SpotCone p={[-1.6, 9, 0.2]} h={9} r={2.0} color="#fff6d8" o={0.2 * dim} />
     <Person p={P} h={h} look={demCoat} f={f} pose={{ mood: t < 8.5 ? "worry" : "gulp", nerv: 0.4 + 0.5 * dim, sweat: dim, lookX: Math.sin(f * 0.6) * 0.8 * dim, hunch: 0.3 * dim, armR: clip > 0 ? [0.22, 0.48] : undefined, armRK: clip }} />
     <FaceGroup p={P}><group scale={clip + 0.001}><CanvasPlane p={[hand(h, [0.22, 0.48], 0, false, 0.3)[0] + 0.15, hand(h, [0.22, 0.48], 0, false, 0.3)[1] + 0.25, 0.34]} s={[0.8, 1.0]} px={[160, 200]} frame={INK} draw={(c, W, H) => { c.fillStyle = "#8a6a3a"; c.fillRect(0, 0, W, H); c.fillStyle = "#fffaf0"; c.fillRect(10, 20, W - 20, H - 30); c.fillStyle = INK; c.font = "800 18px Inter, Arial"; c.textAlign = "center"; c.fillText("OPERATIONS", W / 2, 60); c.fillText("PERFORMED", W / 2, 84); c.fillStyle = "#e5233a"; c.font = "900 80px Inter, Arial"; c.fillText("0", W / 2, 170); }} /></group></FaceGroup>
@@ -120,10 +121,10 @@ const K4: Key[] = [
   { t: 13.2, pos: [0.8, 2.1, 6.2], look: [0.0, 1.8, -2.4], fov: 48 },
 ];
 export const SteelCorridor: React.FC<{ t: number; f: number; red?: number }> = ({ t, f, red = 0 }) => (<>
-  <Lights warm="#e0ecff" />
-  <Floor kind="tile" a="#6a7684" b="#626e7c" unit={1.0} w={30} d={24} />
-  <SideWall x={-7} kind="plain" a="#8a96a4" b="#8a96a4" /><SideWall x={7} kind="plain" a="#8a96a4" b="#8a96a4" />
-  {[1.2, 2.0, 7.6].map((y) => <Cyl key={y} p={[0, y + 0.0, -5.6]} rt={0.12} h={14} color={y > 7 ? "#c9a24a" : "#5a6878"} line={2} rot={[0, 0, Math.PI / 2]} />)}
+  <Lights warm="#fff0d0" />
+  <Floor kind="tile" a="#1c2a6e" b="#22327a" unit={1.0} w={30} d={24} />
+  <SideWall x={-7} kind="plain" a="#2f4cb0" b="#2f4cb0" /><SideWall x={7} kind="plain" a="#2f4cb0" b="#2f4cb0" />
+  {[1.2, 2.0, 7.6].map((y) => <Cyl key={y} p={[0, y + 0.0, -5.6]} rt={0.12} h={14} color={y > 7 ? "#ffc23a" : y > 1.5 ? "#e5233a" : "#d8b24a"} line={2} rot={[0, 0, Math.PI / 2]} />)}
   {[-4.8, 4.8].map((x) => <React.Fragment key={x}><Box p={[x, 6.2, -5.5]} s={[0.6, 0.4, 0.3]} color="#3a4654" line={2} /><Glow p={[x, 5.9, -5.2]} r={1.5} color={red > 0 ? "rgba(255,40,40,1)" : "rgba(230,240,255,1)"} o={red > 0 ? 0.4 + 0.4 * Math.abs(Math.sin(f * 0.25)) : 0.45} /></React.Fragment>)}
   <Cyl p={[5.6, 0.7, -5.3]} rt={0.22} h={1.4} color="#e5233a" line={2} />
   <Dust t={t} area={[6, 5, 4]} color="rgba(220,235,255,.9)" />
@@ -134,8 +135,8 @@ export const S4 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={K4} />
     <SteelCorridor t={t} f={f} />
-    <WallDoor z={-6} W={14} kind="plain" a="#9aa4ae" b="#9aa4ae" door={{ x: -3.2, w: 1.6, h: 4.2 }} base="#3a4654" />
-    <Door p={[-3.2, 0, -5.9]} w={1.6} h={4.2} color="#7e8894" />
+    <WallDoor z={-6} W={14} kind="plain" a="#3a5ac0" b="#3a5ac0" door={{ x: -3.2, w: 1.6, h: 4.2 }} base="#141650" />
+    <Door p={[-3.2, 0, -5.9]} w={1.6} h={4.2} color="#d8dee8" />
     <CanvasPlane p={[-3.2, 4.8, -5.85]} s={[2.4, 0.5]} px={[480, 100]} frame={INK} draw={(c, W, H) => { c.fillStyle = "#f2f4f8"; c.fillRect(0, 0, W, H); c.fillStyle = INK; c.font = "900 40px Inter, Arial"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("SURGEON  LT. J. CYR", W / 2, H / 2 + 2); }} />
     <CanvasPlane p={[2.6, 3.4, -5.85]} s={[1.6, 2.0]} px={[160, 200]} frame={INK} draw={(c, W, H) => { c.fillStyle = "#fff"; c.fillRect(0, 0, W, H); c.fillStyle = "#e5233a"; c.fillRect(W / 2 - 18, 30, 36, 110); c.fillRect(W / 2 - 55, 67, 110, 36); c.fillStyle = INK; c.font = "900 26px Inter, Arial"; c.textAlign = "center"; c.fillText("SICK BAY →", W / 2, 180); }} />
     <Person p={P} h={3.6} look={demCoat} f={f} pose={{ mood: t < 12.1 ? "smile" : "gulp", nerv: t > 12.15 ? 0.5 : 0, sweat: t > 12.3 ? 1 : 0, arms: "hold", armK: 0.5, lookX: t > 12.2 ? -0.6 : 0 }} />
@@ -199,7 +200,7 @@ export const S6 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={K6} />
     <Lights warm="#e8eeff" />
-    <Floor kind="tile" a="#c8ccd4" b="#b8bcc6" unit={1.4} w={30} d={26} />
+    <Floor kind="tile" a="#f2c85a" b="#e6b848" unit={1.4} w={30} d={26} />
     <WallDoor z={-7} W={30} kind="plain" a="#3a4a7a" b="#344476" base="#1a2240" />
     <SideWall x={-8} kind="plain" a="#3a4a7a" b="#344476" /><SideWall x={8} kind="plain" a="#3a4a7a" b="#344476" />
     <CanvasPlane p={[0.6, 6.4, -6.85]} s={[6.4, 1.2]} px={[640, 120]} frame="#d8b24a" draw={(c, W, H) => { c.fillStyle = "#fff"; c.fillRect(0, 0, W, H); c.fillStyle = "#c0261c"; c.font = "900 46px Inter, Arial"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("NAVY NEEDS DOCTORS!", W / 2, 44); c.fillStyle = "#1d2a5a"; c.font = "800 30px Inter, Arial"; c.fillText("ROYAL CANADIAN NAVY", W / 2, 92); }} />
@@ -236,9 +237,9 @@ export const S7 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={K7} />
     <SteelCorridor t={t} f={f} red={1} />
-    <WallDoor z={-4} W={14} kind="plain" a="#9aa4ae" b="#9aa4ae" door={{ x: -4.0, w: 1.6, h: 4.2 }} base="#3a4654" />
+    <WallDoor z={-4} W={14} kind="plain" a="#3a5ac0" b="#3a5ac0" door={{ x: -4.0, w: 1.6, h: 4.2 }} base="#141650" />
     <Box p={[-4.0, 2.1, -7.6]} s={[3, 4.2, 0.2]} color="#c8a878" line={2} /><Glow p={[-4.0, 2.2, -5.4]} r={2} color="rgba(255,220,150,1)" o={0.4 * door} />
-    <Door p={[-4.0, 0, -3.9]} w={1.6} h={4.2} color="#7e8894" open={door} />
+    <Door p={[-4.0, 0, -3.9]} w={1.6} h={4.2} color="#d8dee8" open={door} />
     <CanvasPlane p={[-4.0, 4.7, -3.85]} s={[1.8, 0.4]} px={[360, 80]} frame={INK} draw={(c, W, H) => { c.fillStyle = "#f2f4f8"; c.fillRect(0, 0, W, H); c.fillStyle = INK; c.font = "900 40px Inter, Arial"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("CABIN 3", W / 2, H / 2 + 2); }} />
     <Cyl p={[2.6, 5.8, -3.8]} rt={0.25} h={0.4} color="#e5233a" line={2} /><Glow p={[2.6, 5.8, -3.5]} r={3} color="rgba(255,30,30,1)" o={0.35 + 0.45 * Math.abs(Math.sin(f * 0.3))} />
     <Stretcher p={[2.8, 0.18, 0.8]} rotY={0.3} /><Stretcher p={[4.2, 0.18, -1.8]} rotY={-0.2} blanket="#6a5a3a" />
@@ -260,8 +261,8 @@ export const S8 = ({ t, f }: Ctx) => {
     <Cam t={t} keys={K8} />
     <Lights warm="#ffe2b0" />
     <Floor kind="plank" a="#6a5a4a" b="#5e4e40" unit={1.0} w={20} d={20} />
-    <WallDoor z={-6} W={16} kind="plain" a="#b8b0a0" b="#b0a898" base="#4a4038" />
-    <SideWall x={-5} kind="plain" a="#b8b0a0" b="#b0a898" /><SideWall x={5} kind="plain" a="#b8b0a0" b="#b0a898" />
+    <WallDoor z={-6} W={16} kind="plain" a="#2f7a5a" b="#2a7054" base="#143a2a" />
+    <SideWall x={-5} kind="plain" a="#2f7a5a" b="#2a7054" /><SideWall x={5} kind="plain" a="#2f7a5a" b="#2a7054" />
     {/* porthole with the sea */}
     <group position={[2.6, 4.0, -5.85]}><Cyl p={[0, 0, 0]} rt={0.9} h={0.2} color="#c9a24a" line={3} rot={[Math.PI / 2, 0, 0]} /><CanvasPlane p={[0, 0, 0.12]} s={[1.4, 1.4]} px={[140, 140]} draw={(c, W, H) => { c.save(); c.beginPath(); c.arc(W / 2, H / 2, W / 2, 0, 7); c.clip(); c.fillStyle = "#8aa0c0"; c.fillRect(0, 0, W, H); const y = H * 0.55 + Math.sin(t * 1.6) * 10; c.fillStyle = "#2f5f8a"; c.fillRect(0, y, W, H); c.restore(); }} /></group>
     {/* bunk, locker, books */}

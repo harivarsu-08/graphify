@@ -6,7 +6,7 @@ import { V3, lerp, clamp } from "./kit";
 import { Glow } from "./props";
 
 /* animated sea surface (canvas waves) at height y */
-export const Sea: React.FC<{ y?: number; t: number; color?: string; w?: number; d?: number; z?: number }> = ({ y = -2, t, color = "#2f5f8a", w = 200, d = 160, z = -40 }) => (
+export const Sea: React.FC<{ y?: number; t: number; color?: string; w?: number; d?: number; z?: number }> = ({ y = -2, t, color = "#1f4fb0", w = 200, d = 160, z = -40 }) => (
   <CanvasPlane p={[0, y, z]} rot={[-Math.PI / 2, 0, 0]} s={[w, d]} px={[1024, 820]} draw={(c, W, H) => {
     c.fillStyle = color; c.fillRect(0, 0, W, H); c.strokeStyle = "rgba(255,255,255,.35)"; c.lineWidth = 3;
     for (let r = 0; r < 40; r++) { const yy = (r / 40) * H, off = (t * 30 + r * 37) % 80; c.beginPath(); for (let x = -80 + off; x < W; x += 80) { c.moveTo(x, yy); c.quadraticCurveTo(x + 20, yy - 6, x + 40, yy); } c.stroke(); }

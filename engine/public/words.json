@@ -1,672 +1,682 @@
 [
  {
-  "word": "Red",
-  "start": 0.09,
-  "end": 0.3
+  "word": "He",
+  "start": 0.0,
+  "end": 0.18
  },
  {
-  "word": "lights",
-  "start": 0.3,
-  "end": 0.69
+  "word": "sold",
+  "start": 0.18,
+  "end": 0.48
  },
  {
-  "word": "flood",
-  "start": 0.69,
-  "end": 1.19
+  "word": "a",
+  "start": 0.48,
+  "end": 0.53
  },
  {
-  "word": "the",
-  "start": 1.19,
-  "end": 1.26
+  "word": "fake",
+  "start": 0.53,
+  "end": 1.0
  },
  {
-  "word": "bunker",
-  "start": 1.26,
+  "word": "masterpiece",
+  "start": 1.0,
   "end": 1.73
  },
  {
-  "word": "A",
-  "start": 1.94,
-  "end": 1.99
- },
- {
-  "word": "screen",
-  "start": 1.99,
-  "end": 2.46
- },
- {
-  "word": "flashes",
-  "start": 2.46,
-  "end": 3.21
- },
- {
-  "word": "LAUNCH",
-  "start": 3.34,
-  "end": 4.01
- },
- {
-  "word": "Lieutenant",
-  "start": 4.22,
-  "end": 4.65
- },
- {
-  "word": "Colonel",
-  "start": 4.65,
-  "end": 4.94
- },
- {
-  "word": "Stanislav",
-  "start": 4.94,
-  "end": 5.6
- },
- {
-  "word": "Petrov",
-  "start": 5.6,
-  "end": 6.18
- },
- {
-  "word": "watches",
-  "start": 6.18,
-  "end": 6.64
- },
- {
-  "word": "a",
-  "start": 6.64,
-  "end": 6.68
- },
- {
-  "word": "satellite",
-  "start": 6.68,
-  "end": 7.19
- },
- {
-  "word": "report",
-  "start": 7.19,
-  "end": 7.78
- },
- {
-  "word": "one",
-  "start": 7.78,
-  "end": 8.03
- },
- {
-  "word": "American",
-  "start": 8.03,
-  "end": 8.45
- },
- {
-  "word": "missile",
-  "start": 8.45,
-  "end": 9.05
- },
- {
-  "word": "then",
-  "start": 9.05,
-  "end": 9.27
- },
- {
-  "word": "four",
-  "start": 9.27,
-  "end": 9.65
- },
- {
-  "word": "more",
-  "start": 9.65,
-  "end": 10.01
- },
- {
-  "word": "His",
-  "start": 10.2,
-  "end": 10.38
- },
- {
-  "word": "job",
-  "start": 10.38,
-  "end": 10.66
- },
- {
-  "word": "is",
-  "start": 10.66,
-  "end": 10.76
- },
- {
-  "word": "simple",
-  "start": 10.76,
-  "end": 11.32
- },
- {
-  "word": "pick",
-  "start": 11.32,
-  "end": 11.52
- },
- {
-  "word": "up",
-  "start": 11.52,
-  "end": 11.63
- },
- {
-  "word": "the",
-  "start": 11.63,
-  "end": 11.72
- },
- {
-  "word": "phone",
-  "start": 11.72,
-  "end": 12.17
- },
- {
-  "word": "and",
-  "start": 12.17,
-  "end": 12.39
- },
- {
-  "word": "tell",
-  "start": 12.39,
-  "end": 12.66
- },
- {
-  "word": "his",
-  "start": 12.66,
-  "end": 12.8
- },
- {
-  "word": "commanders",
-  "start": 12.8,
-  "end": 13.5
- },
- {
-  "word": "Soviet",
-  "start": 13.65,
-  "end": 14.14
- },
- {
-  "word": "leaders",
-  "start": 14.14,
-  "end": 14.56
- },
- {
-  "word": "are",
-  "start": 14.56,
-  "end": 14.73
- },
- {
-  "word": "on",
-  "start": 14.73,
-  "end": 14.9
- },
- {
-  "word": "edge",
-  "start": 14.9,
-  "end": 15.5
- },
- {
-  "word": "convinced",
-  "start": 15.5,
-  "end": 16.17
- },
- {
-  "word": "Washington",
-  "start": 16.17,
-  "end": 16.74
- },
- {
-  "word": "is",
-  "start": 16.74,
-  "end": 16.85
- },
- {
-  "word": "preparing",
-  "start": 16.85,
-  "end": 17.32
- },
- {
-  "word": "a",
-  "start": 17.32,
-  "end": 17.38
- },
- {
-  "word": "first",
-  "start": 17.38,
-  "end": 17.81
- },
- {
-  "word": "strike",
-  "start": 17.81,
-  "end": 18.38
- },
- {
-  "word": "One",
-  "start": 18.38,
-  "end": 18.7
- },
- {
-  "word": "call",
-  "start": 18.7,
-  "end": 19.03
- },
- {
-  "word": "could",
-  "start": 19.03,
-  "end": 19.21
- },
- {
-  "word": "send",
-  "start": 19.21,
-  "end": 19.43
- },
- {
-  "word": "missiles",
-  "start": 19.43,
-  "end": 19.86
- },
- {
-  "word": "flying",
-  "start": 19.86,
-  "end": 20.36
- },
- {
-  "word": "within",
-  "start": 20.36,
-  "end": 20.78
- },
- {
-  "word": "minutes",
-  "start": 20.78,
-  "end": 21.31
- },
- {
-  "word": "Petrov",
-  "start": 21.47,
-  "end": 21.94
- },
- {
-  "word": "hesitates",
-  "start": 21.94,
-  "end": 22.74
- },
- {
-  "word": "Five",
-  "start": 22.88,
-  "end": 23.26
- },
- {
-  "word": "missiles",
-  "start": 23.26,
-  "end": 23.66
- },
- {
-  "word": "seems",
-  "start": 23.66,
-  "end": 24.09
- },
- {
-  "word": "too",
-  "start": 24.09,
-  "end": 24.35
- },
- {
-  "word": "few",
-  "start": 24.35,
-  "end": 24.76
- },
- {
-  "word": "for",
-  "start": 24.76,
-  "end": 25.07
- },
- {
-  "word": "a",
-  "start": 25.07,
-  "end": 25.1
- },
- {
-  "word": "real",
-  "start": 25.1,
-  "end": 25.34
- },
- {
-  "word": "attack",
-  "start": 25.34,
-  "end": 25.96
- },
- {
-  "word": "The",
-  "start": 25.96,
-  "end": 26.04
- },
- {
-  "word": "warning",
-  "start": 26.04,
-  "end": 26.4
- },
- {
-  "word": "system",
-  "start": 26.4,
-  "end": 26.79
- },
- {
-  "word": "is",
-  "start": 26.79,
-  "end": 26.91
- },
- {
-  "word": "brand",
-  "start": 26.91,
-  "end": 27.31
- },
- {
-  "word": "new",
-  "start": 27.31,
-  "end": 27.63
- },
- {
-  "word": "Ground",
-  "start": 27.81,
-  "end": 28.09
- },
- {
-  "word": "radar",
-  "start": 28.09,
-  "end": 28.41
- },
- {
-  "word": "shows",
-  "start": 28.41,
-  "end": 28.7
- },
- {
-  "word": "nothing",
-  "start": 28.7,
-  "end": 29.35
- },
- {
-  "word": "He",
-  "start": 29.35,
-  "end": 29.44
- },
- {
-  "word": "decides",
-  "start": 29.44,
-  "end": 29.95
- },
- {
   "word": "to",
-  "start": 29.95,
-  "end": 30.09
+  "start": 1.73,
+  "end": 1.89
  },
  {
-  "word": "wait",
-  "start": 30.09,
-  "end": 30.64
+  "word": "a",
+  "start": 1.89,
+  "end": 1.94
  },
  {
-  "word": "Now",
-  "start": 30.64,
-  "end": 31.1
+  "word": "Nazi",
+  "start": 1.94,
+  "end": 2.42
  },
  {
-  "word": "imagine",
-  "start": 31.1,
-  "end": 31.57
+  "word": "leader",
+  "start": 2.42,
+  "end": 2.91
+ },
+ {
+  "word": "Then",
+  "start": 3.09,
+  "end": 3.51
  },
  {
   "word": "he",
-  "start": 31.57,
-  "end": 31.72
+  "start": 3.51,
+  "end": 3.72
  },
  {
-  "word": "reaches",
-  "start": 31.72,
-  "end": 32.07
+  "word": "had",
+  "start": 3.72,
+  "end": 3.91
  },
  {
-  "word": "for",
-  "start": 32.07,
-  "end": 32.19
+  "word": "to",
+  "start": 3.91,
+  "end": 4.0
  },
  {
-  "word": "the",
-  "start": 32.19,
-  "end": 32.27
+  "word": "prove",
+  "start": 4.0,
+  "end": 4.42
  },
  {
-  "word": "phone",
-  "start": 32.27,
-  "end": 32.72
+  "word": "it",
+  "start": 4.42,
+  "end": 4.51
  },
  {
-  "word": "instead",
-  "start": 32.72,
-  "end": 33.35
+  "word": "was",
+  "start": 4.51,
+  "end": 4.73
  },
  {
-  "word": "Moscow",
-  "start": 33.46,
-  "end": 33.93
+  "word": "fake",
+  "start": 4.73,
+  "end": 5.11
  },
  {
-  "word": "fires",
-  "start": 33.93,
-  "end": 34.45
+  "word": "to",
+  "start": 5.11,
+  "end": 5.26
  },
  {
-  "word": "back",
-  "start": 34.45,
-  "end": 35.0
+  "word": "save",
+  "start": 5.26,
+  "end": 5.62
  },
  {
-  "word": "Washington",
-  "start": 35.0,
-  "end": 35.58
+  "word": "his",
+  "start": 5.62,
+  "end": 5.79
  },
  {
-  "word": "answers",
-  "start": 35.58,
-  "end": 36.26
+  "word": "life",
+  "start": 5.79,
+  "end": 6.33
  },
  {
-  "word": "The",
-  "start": 36.39,
-  "end": 36.5
+  "word": "In",
+  "start": 6.55,
+  "end": 6.66
  },
  {
-  "word": "date",
-  "start": 36.5,
-  "end": 36.86
+  "word": "nineteen",
+  "start": 6.66,
+  "end": 7.06
  },
  {
-  "word": "is",
-  "start": 36.86,
-  "end": 36.95
+  "word": "forty",
+  "start": 7.06,
+  "end": 7.36
  },
  {
-  "word": "September",
-  "start": 36.95,
-  "end": 37.45
- },
- {
-  "word": "26",
-  "start": 37.45,
-  "end": 38.19
- },
- {
-  "word": "1983",
-  "start": 38.19,
-  "end": 39.44
- },
- {
-  "word": "and",
-  "start": 39.44,
-  "end": 39.59
- },
- {
-  "word": "the",
-  "start": 39.59,
-  "end": 39.66
- },
- {
-  "word": "world",
-  "start": 39.66,
-  "end": 40.08
- },
- {
-  "word": "nearly",
-  "start": 40.08,
-  "end": 40.67
- },
- {
-  "word": "ends",
-  "start": 40.76,
-  "end": 41.16
- },
- {
-  "word": "over",
-  "start": 41.16,
-  "end": 41.45
+  "word": "three",
+  "start": 7.36,
+  "end": 7.92
  },
  {
   "word": "a",
-  "start": 41.45,
-  "end": 41.48
+  "start": 7.92,
+  "end": 7.98
  },
  {
-  "word": "mistake",
-  "start": 41.48,
-  "end": 42.1
+  "word": "Dutch",
+  "start": 7.98,
+  "end": 8.34
  },
  {
-  "word": "The",
-  "start": 42.21,
-  "end": 42.33
+  "word": "painter",
+  "start": 8.34,
+  "end": 8.76
  },
  {
-  "word": "alarm",
-  "start": 42.33,
-  "end": 42.68
+  "word": "sold",
+  "start": 8.76,
+  "end": 9.03
  },
  {
-  "word": "was",
-  "start": 42.68,
-  "end": 42.88
+  "word": "a",
+  "start": 9.03,
+  "end": 9.07
  },
  {
-  "word": "only",
-  "start": 42.88,
-  "end": 43.17
+  "word": "priceless",
+  "start": 9.07,
+  "end": 9.78
  },
  {
-  "word": "sunlight",
-  "start": 43.17,
-  "end": 43.71
+  "word": "Vermeer",
+  "start": 9.78,
+  "end": 10.28
  },
  {
-  "word": "bouncing",
-  "start": 43.71,
-  "end": 44.12
+  "word": "to",
+  "start": 10.28,
+  "end": 10.42
  },
  {
-  "word": "off",
-  "start": 44.12,
-  "end": 44.29
+  "word": "Hermann",
+  "start": 10.42,
+  "end": 10.84
  },
  {
-  "word": "high",
-  "start": 44.29,
-  "end": 44.52
- },
- {
-  "word": "clouds",
-  "start": 44.52,
-  "end": 45.25
- },
- {
-  "word": "Petrov",
-  "start": 45.25,
-  "end": 45.74
- },
- {
-  "word": "was",
-  "start": 45.74,
-  "end": 45.86
- },
- {
-  "word": "even",
-  "start": 45.86,
-  "end": 46.06
- },
- {
-  "word": "reprimanded",
-  "start": 46.06,
-  "end": 46.77
+  "word": "Goering",
+  "start": 10.84,
+  "end": 11.3
  },
  {
   "word": "for",
-  "start": 46.77,
-  "end": 46.92
+  "start": 11.3,
+  "end": 11.5
  },
  {
-  "word": "sloppy",
-  "start": 46.92,
-  "end": 47.38
- },
- {
-  "word": "paperwork",
-  "start": 47.38,
-  "end": 48.19
- },
- {
-  "word": "History",
-  "start": 48.19,
-  "end": 48.69
- },
- {
-  "word": "turned",
-  "start": 48.69,
-  "end": 49.01
- },
- {
-  "word": "on",
-  "start": 49.01,
-  "end": 49.17
+  "word": "about",
+  "start": 11.5,
+  "end": 11.8
  },
  {
   "word": "one",
-  "start": 49.17,
-  "end": 49.49
+  "start": 11.8,
+  "end": 12.11
+ },
+ {
+  "word": "point",
+  "start": 12.11,
+  "end": 12.4
+ },
+ {
+  "word": "six",
+  "start": 12.4,
+  "end": 12.75
+ },
+ {
+  "word": "five",
+  "start": 12.75,
+  "end": 13.06
+ },
+ {
+  "word": "million",
+  "start": 13.06,
+  "end": 13.65
+ },
+ {
+  "word": "guilders",
+  "start": 13.65,
+  "end": 14.3
+ },
+ {
+  "word": "After",
+  "start": 14.44,
+  "end": 14.76
+ },
+ {
+  "word": "the",
+  "start": 14.76,
+  "end": 14.85
+ },
+ {
+  "word": "war",
+  "start": 14.85,
+  "end": 15.35
+ },
+ {
+  "word": "investigators",
+  "start": 15.48,
+  "end": 16.26
+ },
+ {
+  "word": "traced",
+  "start": 16.26,
+  "end": 16.66
+ },
+ {
+  "word": "the",
+  "start": 16.66,
+  "end": 16.75
+ },
+ {
+  "word": "painting",
+  "start": 16.75,
+  "end": 17.2
+ },
+ {
+  "word": "to",
+  "start": 17.2,
+  "end": 17.3
+ },
+ {
+  "word": "Han",
+  "start": 17.3,
+  "end": 17.68
+ },
+ {
+  "word": "van",
+  "start": 17.68,
+  "end": 17.9
+ },
+ {
+  "word": "Meegeren",
+  "start": 17.9,
+  "end": 18.49
+ },
+ {
+  "word": "Selling",
+  "start": 18.62,
+  "end": 19.11
+ },
+ {
+  "word": "Dutch",
+  "start": 19.11,
+  "end": 19.42
+ },
+ {
+  "word": "treasure",
+  "start": 19.42,
+  "end": 19.81
+ },
+ {
+  "word": "to",
+  "start": 19.81,
+  "end": 19.94
+ },
+ {
+  "word": "the",
+  "start": 19.94,
+  "end": 20.09
+ },
+ {
+  "word": "enemy",
+  "start": 20.09,
+  "end": 20.48
+ },
+ {
+  "word": "was",
+  "start": 20.48,
+  "end": 20.77
+ },
+ {
+  "word": "treason",
+  "start": 20.77,
+  "end": 21.46
+ },
+ {
+  "word": "and",
+  "start": 21.54,
+  "end": 21.69
+ },
+ {
+  "word": "treason",
+  "start": 21.69,
+  "end": 22.31
+ },
+ {
+  "word": "could",
+  "start": 22.31,
+  "end": 22.59
+ },
+ {
+  "word": "mean",
+  "start": 22.59,
+  "end": 22.75
+ },
+ {
+  "word": "death",
+  "start": 22.75,
+  "end": 23.15
+ },
+ {
+  "word": "So",
+  "start": 23.41,
+  "end": 23.85
+ },
+ {
+  "word": "he",
+  "start": 23.85,
+  "end": 24.03
+ },
+ {
+  "word": "made",
+  "start": 24.03,
+  "end": 24.21
+ },
+ {
+  "word": "a",
+  "start": 24.21,
+  "end": 24.25
+ },
+ {
+  "word": "shocking",
+  "start": 24.25,
+  "end": 24.86
+ },
+ {
+  "word": "confession",
+  "start": 24.86,
+  "end": 25.56
+ },
+ {
+  "word": "I",
+  "start": 25.69,
+  "end": 25.81
+ },
+ {
+  "word": "didn't",
+  "start": 25.81,
+  "end": 26.08
+ },
+ {
+  "word": "sell",
+  "start": 26.08,
+  "end": 26.46
+ },
+ {
+  "word": "a",
+  "start": 26.46,
+  "end": 26.5
+ },
+ {
+  "word": "national",
+  "start": 26.5,
+  "end": 26.92
+ },
+ {
+  "word": "treasure",
+  "start": 26.92,
+  "end": 27.39
+ },
+ {
+  "word": "I",
+  "start": 27.52,
+  "end": 27.6
+ },
+ {
+  "word": "forged",
+  "start": 27.6,
+  "end": 28.17
+ },
+ {
+  "word": "it",
+  "start": 28.17,
+  "end": 28.54
+ },
+ {
+  "word": "Nobody",
+  "start": 28.54,
+  "end": 29.13
+ },
+ {
+  "word": "believed",
+  "start": 29.13,
+  "end": 29.55
+ },
+ {
+  "word": "him",
+  "start": 29.55,
+  "end": 29.76
+ },
+ {
+  "word": "So",
+  "start": 29.93,
+  "end": 30.49
+ },
+ {
+  "word": "under",
+  "start": 30.49,
+  "end": 30.72
+ },
+ {
+  "word": "guard",
+  "start": 30.72,
+  "end": 31.3
+ },
+ {
+  "word": "he",
+  "start": 31.3,
+  "end": 31.41
+ },
+ {
+  "word": "picked",
+  "start": 31.41,
+  "end": 31.68
+ },
+ {
+  "word": "up",
+  "start": 31.68,
+  "end": 31.81
+ },
+ {
+  "word": "a",
+  "start": 31.81,
+  "end": 31.89
+ },
+ {
+  "word": "brush",
+  "start": 31.89,
+  "end": 32.29
+ },
+ {
+  "word": "and",
+  "start": 32.29,
+  "end": 32.49
+ },
+ {
+  "word": "painted",
+  "start": 32.49,
+  "end": 32.87
+ },
+ {
+  "word": "another",
+  "start": 32.87,
+  "end": 33.28
+ },
+ {
+  "word": "Vermeer",
+  "start": 33.28,
+  "end": 33.71
+ },
+ {
+  "word": "while",
+  "start": 33.71,
+  "end": 33.94
+ },
+ {
+  "word": "they",
+  "start": 33.94,
+  "end": 34.03
+ },
+ {
+  "word": "watched",
+  "start": 34.03,
+  "end": 34.61
+ },
+ {
+  "word": "It",
+  "start": 34.76,
+  "end": 34.86
+ },
+ {
+  "word": "worked",
+  "start": 34.86,
+  "end": 35.49
+ },
+ {
+  "word": "The",
+  "start": 35.49,
+  "end": 35.59
+ },
+ {
+  "word": "treason",
+  "start": 35.59,
+  "end": 36.05
+ },
+ {
+  "word": "charge",
+  "start": 36.05,
+  "end": 36.39
+ },
+ {
+  "word": "became",
+  "start": 36.39,
+  "end": 36.7
+ },
+ {
+  "word": "forgery",
+  "start": 36.7,
+  "end": 37.41
+ },
+ {
+  "word": "and",
+  "start": 37.41,
+  "end": 37.54
+ },
+ {
+  "word": "he",
+  "start": 37.54,
+  "end": 37.62
+ },
+ {
+  "word": "got",
+  "start": 37.62,
+  "end": 37.86
+ },
+ {
+  "word": "one",
+  "start": 37.86,
+  "end": 38.26
+ },
+ {
+  "word": "year",
+  "start": 38.26,
+  "end": 38.53
+ },
+ {
+  "word": "in",
+  "start": 38.53,
+  "end": 38.62
+ },
+ {
+  "word": "prison",
+  "start": 38.62,
+  "end": 39.12
+ },
+ {
+  "word": "He",
+  "start": 39.23,
+  "end": 39.34
+ },
+ {
+  "word": "never",
+  "start": 39.34,
+  "end": 39.68
+ },
+ {
+  "word": "served",
+  "start": 39.68,
+  "end": 40.05
+ },
+ {
+  "word": "it",
+  "start": 40.05,
+  "end": 40.3
+ },
+ {
+  "word": "Weeks",
+  "start": 40.3,
+  "end": 40.6
+ },
+ {
+  "word": "later",
+  "start": 40.6,
+  "end": 41.1
+ },
+ {
+  "word": "he",
+  "start": 41.1,
+  "end": 41.23
+ },
+ {
+  "word": "died",
+  "start": 41.23,
+  "end": 41.81
+ },
+ {
+  "word": "The",
+  "start": 41.81,
+  "end": 41.88
  },
  {
   "word": "man",
-  "start": 49.49,
-  "end": 49.86
+  "start": 41.88,
+  "end": 42.19
  },
  {
-  "word": "trusting",
-  "start": 49.86,
-  "end": 50.32
+  "word": "who",
+  "start": 42.19,
+  "end": 42.35
  },
  {
-  "word": "his",
-  "start": 50.32,
-  "end": 50.55
+  "word": "fooled",
+  "start": 42.35,
+  "end": 42.73
  },
  {
-  "word": "doubt",
-  "start": 50.55,
-  "end": 50.9
+  "word": "the",
+  "start": 42.73,
+  "end": 42.79
  },
  {
-  "word": "over",
-  "start": 50.9,
-  "end": 51.19
+  "word": "Nazis",
+  "start": 42.79,
+  "end": 43.41
  },
  {
-  "word": "his",
-  "start": 51.19,
-  "end": 51.37
+  "word": "was",
+  "start": 43.41,
+  "end": 43.57
  },
  {
-  "word": "machine",
-  "start": 51.37,
-  "end": 51.92
+  "word": "saved",
+  "start": 43.57,
+  "end": 44.15
+ },
+ {
+  "word": "by",
+  "start": 44.15,
+  "end": 44.28
+ },
+ {
+  "word": "proving",
+  "start": 44.28,
+  "end": 44.83
+ },
+ {
+  "word": "he",
+  "start": 44.83,
+  "end": 45.0
+ },
+ {
+  "word": "was",
+  "start": 45.0,
+  "end": 45.16
+ },
+ {
+  "word": "a",
+  "start": 45.16,
+  "end": 45.2
+ },
+ {
+  "word": "fraud",
+  "start": 45.2,
+  "end": 45.8
  }
 ]

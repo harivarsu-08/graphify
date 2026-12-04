@@ -95,7 +95,7 @@ export const S3 = ({ t, f }: Ctx) => {
     {[[-3.4, -4.8], [-4.2, -4.4], [3.6, -4.6]].map(([x, z], i) => <Painting key={i} p={[x * 1.4, 1.2 + i * 0.4, z]} w={1.0} h={1.3} rot={[0, 0.4 * (i % 2 ? 1 : -1), 0]} />)}
     <Table p={[3.2, 0, -3.2]} w={2.4} d={1.2} h={1.7} top="#5a3a1a" leg="#3a2210" />{[0, 1, 2, 3].map((i) => <Cyl key={i} p={[2.4 + i * 0.5, 1.9, -3.2]} rt={0.12} h={0.3} color={["#e5233a", "#2f6bd0", "#f2c230", "#2fa86a"][i]} line={2} />)}
     <Lamp p={[5.6, 0, -4]} h={3.4} /><Plant p={[-6.6, 0, -4]} s={1.4} />
-    <group position={[-3.4, 6.0, -6.7]} scale={cal + 0.001}><Calendar p={[0, 0, 0]} month="YEAR" day="1943" s={1.8} /></group>
+    <group position={[0.2, 5.3, -2.0]} scale={cal + 0.001}><CanvasPlane p={[0, 0, 0]} s={[2.4, 1.5]} px={[480, 300]} frame={INK} draw={(c, W, H) => { c.fillStyle = "#fffaf0"; c.fillRect(0, 0, W, H); c.fillStyle = "#e23b3b"; c.fillRect(0, 0, W, 78); c.fillStyle = "#fff"; c.font = "900 54px Inter, Arial"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("AMSTERDAM", W / 2, 42); c.fillStyle = INK; c.font = "900 150px Inter, Arial"; c.fillText("1943", W / 2, 190); }} /></group>
     <Easel p={[0.9, 0, -3.2]} h={3.8} />
     <Painting p={[0.9, 3.0, -2.8]} w={1.5} h={1.9} progress={prog} plaque={pl ? "VERMEER" : undefined} glow={pr} />
     {pr > 0 ? Array.from({ length: 6 }, (_, i) => <Glow key={i} p={[0.2 + i * 0.35, 2.4 + Math.sin(f * 0.4 + i) * 0.5 + (i % 3) * 0.3, -2.4]} r={0.35} color="rgba(255,240,170,1)" o={0.6 * pr * (0.5 + 0.5 * Math.sin(f * 0.5 + i * 2))} />) : null}

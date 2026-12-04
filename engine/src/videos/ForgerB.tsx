@@ -75,8 +75,8 @@ export const S8 = ({ t, f }: Ctx) => {
 
 /* ============ S9 34.7 – 39.1  "It worked. The treason charge became forgery, and he got one year in prison." (the verdict document) ============ */
 const K9: Key[] = [
-  { t: 34.6, pos: [0, 5.6, 6.6], look: [0, 1.7, -2.6], fov: 54 },
-  { t: 39.2, pos: [0.4, 4.6, 5.2], look: [0.2, 1.8, -2.6], fov: 48 },
+  { t: 34.6, pos: [0, 5.6, 6.6], look: [0, 1.7, -3.4], fov: 54 },
+  { t: 39.2, pos: [0.4, 5.0, 6.0], look: [0.2, 1.8, -3.4], fov: 52 },
 ];
 export const S9 = ({ t, f }: Ctx) => {
   const strike = seg(t, 35.59, 36.4, E.linear), forg = seg(t, 36.7, 37.3, E.linear), year = seg(t, 37.86, 38.05, E.out(E.cubic)), hit = t > 36.2 && t < 36.5 ? Math.sin(clamp((t - 36.2) / 0.3) * Math.PI) : 0;
@@ -86,12 +86,12 @@ export const S9 = ({ t, f }: Ctx) => {
     <Floor kind="carpet" a="#5a0e28" b="#500c24" unit={1.4} w={26} d={22} />
     <WallDoor z={-7} W={26} kind="plain" a="#7a1632" b="#6e122c" base="#d8b24a" />
     <Table p={[0, 0, -2.6]} w={6.4} d={3.6} h={1.9} top="#6a3a1a" leg="#3a2210" />
-    <CanvasPlane p={[-0.4, 1.99, -2.6]} rot={[-Math.PI / 2, 0, 0.04]} s={[3.4, 4.2]} px={[340, 420]} frame={INK} draw={(c, W, H) => {
+    <CanvasPlane p={[-0.4, 1.99, -3.5]} rot={[-Math.PI / 2, 0, 0.04]} s={[3.4, 3.4]} px={[340, 340]} frame={INK} draw={(c, W, H) => {
       c.fillStyle = "#fffaf0"; c.fillRect(0, 0, W, H); c.fillStyle = "#1a3a8a"; c.fillRect(0, 0, W, 54); c.fillStyle = "#fff"; c.font = "900 30px Inter, Arial"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("VERDICT", W / 2, 30);
-      c.fillStyle = INK; c.font = "800 26px Inter, Arial"; c.fillText("CHARGE:", W / 2, 100); c.font = "900 56px Inter, Arial"; c.fillStyle = "#c0161e"; c.fillText("TREASON", W / 2, 170);
-      if (strike > 0) { c.strokeStyle = INK; c.lineWidth = 10; c.beginPath(); c.moveTo(30, 170); c.lineTo(30 + (W - 60) * strike, 170); c.stroke(); }
-      if (forg > 0) { c.save(); c.beginPath(); c.rect(0, 0, W * forg, H); c.clip(); c.fillStyle = "#1f9a4a"; c.font = "900 54px Inter, Arial"; c.fillText("FORGERY", W / 2, 250); c.restore(); }
-      if (year > 0) { c.save(); c.translate(W / 2, 350); c.rotate(-0.18); const q = 1.7 - 0.7 * year; c.scale(q, q); c.globalAlpha = year; c.strokeStyle = "#e5233a"; c.lineWidth = 10; c.strokeRect(-120, -36, 240, 72); c.fillStyle = "#e5233a"; c.font = "900 48px Inter, Arial"; c.fillText("1 YEAR", 0, 4); c.restore(); }
+      c.fillStyle = INK; c.font = "800 26px Inter, Arial"; c.fillText("CHARGE:", W / 2, 90); c.font = "900 56px Inter, Arial"; c.fillStyle = "#c0161e"; c.fillText("TREASON", W / 2, 145);
+      if (strike > 0) { c.strokeStyle = INK; c.lineWidth = 10; c.beginPath(); c.moveTo(30, 145); c.lineTo(30 + (W - 60) * strike, 145); c.stroke(); }
+      if (forg > 0) { c.save(); c.beginPath(); c.rect(0, 0, W * forg, H); c.clip(); c.fillStyle = "#1f9a4a"; c.font = "900 54px Inter, Arial"; c.fillText("FORGERY", W / 2, 215); c.restore(); }
+      if (year > 0) { c.save(); c.translate(W / 2, 285); c.rotate(-0.18); const q = 1.7 - 0.7 * year; c.scale(q, q); c.globalAlpha = year; c.strokeStyle = "#e5233a"; c.lineWidth = 10; c.strokeRect(-120, -36, 240, 72); c.fillStyle = "#e5233a"; c.font = "900 48px Inter, Arial"; c.fillText("1 YEAR", 0, 4); c.restore(); }
     }} />
     <Gavel p={[2.8, 1.99, -2.4]} hit={hit} s={1.2} />
     <Person p={[0, 0.5, -5.2]} h={3.8} look={judgeL} f={f} shadow={false} pose={{ mood: t < 36.4 ? "deadpan" : "smile", lookX: 0, armR: [0.34, 0.5 + 0.3 * hit], armRK: 1, squash: 0.02 }} />

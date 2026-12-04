@@ -60,7 +60,7 @@ export const TrailMap: React.FC<{ p: V3; rot?: V3; s?: [number, number]; progres
   }} />
 );
 export const Slab: React.FC<{ p: V3; s?: [number, number]; text: string; bg?: string; fg?: string; rot?: V3; size?: number }> = ({ p, s = [3, 0.8], text, bg = "#e5233a", fg = "#ffffff", rot, size = 60 }) => (
-  <CanvasPlane p={p} rot={rot} s={s} px={[Math.round(s[0] * 120), Math.round(s[1] * 120)]} frame={INK} draw={(c, W, H) => { c.fillStyle = bg; c.fillRect(0, 0, W, H); c.fillStyle = fg; c.font = `900 ${size}px Inter, Arial`; c.textAlign = "center"; c.textBaseline = "middle"; text.split("|").forEach((ln, i, a) => c.fillText(ln, W / 2, H / 2 + (i - (a.length - 1) / 2) * size * 1.05 + 3)); }} />
+  <CanvasPlane p={p} rot={rot} s={s} px={[Math.round(s[0] * 120), Math.round(s[1] * 120)]} frame={INK} draw={(c, W, H) => { c.fillStyle = bg; c.fillRect(0, 0, W, H); c.fillStyle = fg; let fs = size; c.font = `900 ${fs}px Inter, Arial`; const lines = text.split("|"); while (fs > 12 && Math.max(...lines.map((l) => c.measureText(l).width)) > W * 0.92) { fs -= 2; c.font = `900 ${fs}px Inter, Arial`; } c.textAlign = "center"; c.textBaseline = "middle"; lines.forEach((ln, i, a) => c.fillText(ln, W / 2, H / 2 + (i - (a.length - 1) / 2) * fs * 1.05 + 3)); }} />
 );
 export const Candle: React.FC<{ p: V3; flame?: number; f?: number }> = ({ p, flame = 1, f = 0 }) => (
   <group position={p}><Cyl p={[0, 0.3, 0]} rt={0.12} h={0.6} color="#f6f0e0" line={2} />{flame > 0 ? <><Ball p={[0, 0.75 + Math.sin(f * 0.8) * 0.02, 0]} r={0.1 * flame} color="#ffb02a" ink={0.02} s={[0.8, 1.4, 0.8]} /><Glow p={[0, 0.8, 0.1]} r={1.6} color="rgba(255,190,80,1)" o={0.55 * flame} /></> : null}</group>

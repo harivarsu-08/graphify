@@ -10,6 +10,7 @@ import { Salad } from "./videos/Salad";
 import { Petrov } from "./videos/Petrov";
 import { Forger } from "./videos/Forger";
 import { Bernhard } from "./videos/Bernhard";
+import { ThumbForger, ThumbBernhard } from "./videos/Thumbs";
 // DURATION: set durationInFrames = ceil(voiceover_seconds * 30). Use --props or edit per video.
 export const Root: React.FC = () => <>
   <Composition id="Main" component={Main} width={720} height={1280} fps={30} durationInFrames={60} />
@@ -21,4 +22,6 @@ export const Root: React.FC = () => <>
   <Composition id="Petrov" component={Petrov} width={720} height={1280} fps={30} durationInFrames={1560} />
   <Composition id="Forger" component={Forger} width={720} height={1280} fps={30} durationInFrames={1377} />
   <Composition id="Bernhard" component={Bernhard} width={720} height={1280} fps={30} durationInFrames={2022} />
+  <Composition id="ThumbForger" component={ThumbForger} width={1280} height={720} fps={30} durationInFrames={2} />
+  <Composition id="ThumbBernhard" component={ThumbBernhard} width={1280} height={720} fps={30} durationInFrames={2} />
 </>;

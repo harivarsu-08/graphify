@@ -23,7 +23,8 @@ export const S7 = ({ t, f }: Ctx) => {
     <Lab warm="#ffc8a0" />
     <HeatBlock p={[0, 3.7, -2.6]} s={3.6} hot={hot} />
     <Glow p={[0, 3.7, -2.2]} r={5} color="rgba(255,80,30,1)" o={0.35 * hot} />
-    <group position={[0, 6.0, -1.0]} scale={tr + 0.001}><Slab p={[0, 0, 0]} s={[3.2, 0.65]} text="NOWHERE TO GO" bg="#e5233a" fg="#fff" size={46} /></group>
+    <group position={[0, 5.8, -1.0]} scale={pop(t, 23.0) + 0.001}><Slab p={[0, 0, 0]} s={[2.9, 0.4]} text="INSIDE THE CONCRETE" bg="#ffffff" fg="#1b1b2a" size={30} /></group>
+    <group position={[0, 6.55, -1.0]} scale={tr + 0.001}><Slab p={[0, 0, 0]} s={[3.2, 0.65]} text="NOWHERE TO GO" bg="#e5233a" fg="#fff" size={46} /></group>
     <group position={[0, 3.7, -1.0]} scale={co + 0.001}><Slab p={[0, 0, 0]} s={[1.7, 0.5]} text="CORE: HOT" bg="#e5233a" fg="#fff" size={36} /></group>
     <group position={[0, 2.5, -1.0]} scale={ou + 0.001}><Slab p={[0, 0, 0]} s={[2.0, 0.5]} text="OUTSIDE: COOL" bg="#2f9be0" fg="#fff" size={34} /></group>
     <Dust t={t} area={[6, 5, 4]} color="rgba(255,190,150,.8)" />
@@ -38,10 +39,11 @@ export const S8 = ({ t, f }: Ctx) => {
     <Lab warm="#ffc8a0" />
     <HeatBlock p={[0, 3.7, -2.6]} s={3.6} hot={1} expand={ex} crack={crack} />
     {drip > 0 ? Array.from({ length: 8 }, (_, i) => <Ball key={i} p={[-1.3 + i * 0.37, 1.9 - ((f * 0.1 + i * 0.35) % 1.8) * drip, -2.3]} r={0.1} color="#3ab0ff" ink={0} />) : null}
-    <group position={[0, 6.0, -1.0]} scale={hx + 0.001}><Slab p={[0, 0, 0]} s={[3.2, 0.65]} text="HOT = EXPANDS" bg="#e5233a" fg="#fff" size={44} /></group>
-    <group position={[0, 6.0, -1.0]} scale={cl + 0.001}><Slab p={[0, 0, 0]} s={[3.2, 0.65]} text="COOL = DOESN'T" bg="#2f9be0" fg="#fff" size={44} /></group>
-    <group position={[0, 6.0, -1.0]} scale={st + 0.001}><Slab p={[0, 0, 0]} s={[2.6, 0.75]} text="STRESS!" bg="#1b1b2a" fg="#ff3b3b" size={62} rot={[0, 0, -0.04]} /></group>
-    <group position={[0, 6.0, -1.0]} scale={lk + 0.001}><Slab p={[0, 0, 0]} s={[3.0, 0.7]} text="LEAKING" bg="#2f9be0" fg="#fff" size={54} /></group>
+    <group position={[0, 5.8, -1.0]} scale={pop(t, 29.5) + 0.001}><Slab p={[0, 0, 0]} s={[2.9, 0.4]} text="INSIDE THE CONCRETE" bg="#ffffff" fg="#1b1b2a" size={30} /></group>
+    <group position={[0, 6.55, -1.0]} scale={hx + 0.001}><Slab p={[0, 0, 0]} s={[3.2, 0.65]} text="HOT = EXPANDS" bg="#e5233a" fg="#fff" size={44} /></group>
+    <group position={[0, 6.55, -1.0]} scale={cl + 0.001}><Slab p={[0, 0, 0]} s={[3.2, 0.65]} text="COOL = DOESN'T" bg="#2f9be0" fg="#fff" size={44} /></group>
+    <group position={[0, 6.55, -1.0]} scale={st + 0.001}><Slab p={[0, 0, 0]} s={[2.6, 0.75]} text="STRESS!" bg="#1b1b2a" fg="#ff3b3b" size={62} rot={[0, 0, -0.04]} /></group>
+    <group position={[0, 6.55, -1.0]} scale={lk + 0.001}><Slab p={[0, 0, 0]} s={[3.0, 0.7]} text="LEAKING" bg="#2f9be0" fg="#fff" size={54} /></group>
     <Dust t={t} area={[6, 5, 4]} color="rgba(255,190,150,.8)" />
   </>);
 };
@@ -91,16 +93,14 @@ export const S11 = ({ t, f }: Ctx) => {
 
 /* S12 49.5 – 52.6 "Speed built one dam. Science built the other." */
 export const S12 = ({ t, f }: Ctx) => {
-  const sp = pop(t, 49.5), sc = pop(t, 51.06);
+  const sp = pop(t, 49.5) * (t > 51.0 ? 0 : 1), sc = pop(t, 51.06), a = t < 51.06;
   return (<>
-    <Cam t={t} keys={kk(49.4, 52.7, [0, 3.0, 9.4], [0, 3.2, -2.2], [0, 3.0, 8.4], [0, 3.3, -2.2], 56, 52)} />
+    <Cam t={t} keys={kd(49.4, 52.7)} />
     <Out />
-    <Dam3D p={[-2.0, 2.2, -3.6]} s={0.45} crack={1} leak={0.9} tint="#a8acb4" />
-    <Dam3D p={[2.0, 2.2, -3.6]} s={0.45} grid={[5, 4]} />
-    <Person p={[-1.3, 0, -0.5]} h={2.6} look={engR} f={f} pose={{ mood: "shock", lookX: 0.4, arms: "head", armK: 1, nerv: 0.5 }} />
-    <Person p={[1.3, 0, -0.5]} h={2.6} look={engC} f={f + 4} pose={{ mood: "grin", lookX: -0.4, flip: true, arms: "up", armK: 1 }} />
-    <group position={[-1.3, 5.8, -1.0]} scale={sp + 0.001}><Slab p={[0, 0, 0]} s={[2.1, 0.65]} text="SPEED" bg="#e08a2a" fg="#fff" size={54} /></group>
-    <group position={[1.3, 5.8, -1.0]} scale={sc + 0.001}><Slab p={[0, 0, 0]} s={[2.1, 0.65]} text="SCIENCE" bg="#1f9a4a" fg="#fff" size={50} /></group>
+    {a ? <Dam3D p={[0, 0, -5.0]} crack={1} leak={0.9} tint="#a8acb4" /> : <Dam3D p={[0, 0, -5.0]} grid={[6, 4]} pipes={1} />}
+    {a ? <Person p={[-1.3, 0, -0.8]} h={3.3} look={engR} f={f} pose={{ mood: "shock", lookX: 0.4, arms: "head", armK: 1, nerv: 0.5 }} /> : <Person p={[1.3, 0, -0.8]} h={3.3} look={engC} f={f + 4} pose={{ mood: "grin", lookX: -0.4, flip: true, arms: "up", armK: 1 }} />}
+    <group position={[0, 5.9, -1.0]} scale={sp + 0.001}><Slab p={[0, 0, 0]} s={[2.9, 0.75]} text="SPEED" bg="#e08a2a" fg="#fff" size={62} /></group>
+    <group position={[0, 5.9, -1.0]} scale={sc + 0.001}><Slab p={[0, 0, 0]} s={[2.9, 0.75]} text="SCIENCE" bg="#1f9a4a" fg="#fff" size={58} /></group>
     <Dust t={t} area={[6, 5, 4]} />{void [Cyl, SideWall, lerp, Hourglass]}
   </>);
 };

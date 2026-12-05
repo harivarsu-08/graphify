@@ -113,8 +113,9 @@ export const S6 = ({ t, f }: Ctx) => {
     <HeatBlock p={[-0.8, 3.9, -2.6]} s={3.0} hot={seg(t, 22.05, 22.9) * 0.7} />
     <Thermo p={[1.9, 0.6, -2.0]} level={lvl} h={3.4} />
     <Glow p={[-0.8, 3.9, -2.2]} r={4} color="rgba(255,80,30,1)" o={0.4 * lvl} />
-    <group position={[0, 6.0, -1.0]} scale={dr + 0.001}><Slab p={[0, 0, 0]} s={[3.0, 0.65]} text="NOT DRYING" bg="#1b1b2a" fg="#9ad8ff" size={50} /></group>
-    <group position={[0, 6.0, -1.0]} scale={hu + 0.001}><Slab p={[0, 0, 0]} s={[3.0, 0.7]} text="HEATS UP" bg="#e5233a" fg="#fff" size={56} /></group>
+    <group position={[0, 5.8, -1.0]} scale={pop(t, 20.2) + 0.001}><Slab p={[0, 0, 0]} s={[2.9, 0.4]} text="INSIDE THE CONCRETE" bg="#ffffff" fg="#1b1b2a" size={30} /></group>
+    <group position={[0, 6.55, -1.0]} scale={dr + 0.001}><Slab p={[0, 0, 0]} s={[3.0, 0.65]} text="NOT DRYING" bg="#1b1b2a" fg="#9ad8ff" size={50} /></group>
+    <group position={[0, 6.55, -1.0]} scale={hu + 0.001}><Slab p={[0, 0, 0]} s={[3.0, 0.7]} text="HEATS UP" bg="#e5233a" fg="#fff" size={56} /></group>
     <Dust t={t} area={[6, 5, 4]} color="rgba(255,190,150,.8)" />
   </>);
 };

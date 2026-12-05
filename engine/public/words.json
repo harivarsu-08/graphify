@@ -1,937 +1,732 @@
 [
  {
-  "word": "The",
+  "word": "Two",
   "start": 0.0,
-  "end": 0.15
+  "end": 0.33
  },
  {
-  "word": "Nazis",
-  "start": 0.15,
-  "end": 0.68
+  "word": "engineers",
+  "start": 0.33,
+  "end": 0.91
  },
  {
-  "word": "forged",
-  "start": 0.68,
-  "end": 1.11
+  "word": "raced",
+  "start": 0.91,
+  "end": 1.42
  },
  {
-  "word": "British",
-  "start": 1.11,
+  "word": "to",
+  "start": 1.42,
   "end": 1.52
  },
  {
-  "word": "banknotes",
+  "word": "build",
   "start": 1.52,
-  "end": 2.2
- },
- {
-  "word": "so",
-  "start": 2.2,
-  "end": 2.41
- },
- {
-  "word": "well",
-  "start": 2.41,
-  "end": 2.98
- },
- {
-  "word": "that",
-  "start": 2.98,
-  "end": 3.15
- },
- {
-  "word": "even",
-  "start": 3.15,
-  "end": 3.42
- },
- {
-  "word": "experts",
-  "start": 3.42,
-  "end": 4.1
- },
- {
-  "word": "struggled",
-  "start": 4.1,
-  "end": 4.52
- },
- {
-  "word": "to",
-  "start": 4.52,
-  "end": 4.61
- },
- {
-  "word": "tell",
-  "start": 4.61,
-  "end": 4.85
- },
- {
-  "word": "them",
-  "start": 4.85,
-  "end": 4.98
- },
- {
-  "word": "apart",
-  "start": 4.98,
-  "end": 5.6
- },
- {
-  "word": "And",
-  "start": 5.6,
-  "end": 5.72
- },
- {
-  "word": "the",
-  "start": 5.72,
-  "end": 5.78
- },
- {
-  "word": "forgers",
-  "start": 5.78,
-  "end": 6.53
- },
- {
-  "word": "were",
-  "start": 6.53,
-  "end": 6.73
- },
- {
-  "word": "prisoners",
-  "start": 6.73,
-  "end": 7.61
- },
- {
-  "word": "It's",
-  "start": 7.77,
-  "end": 7.95
- },
- {
-  "word": "1942",
-  "start": 7.95,
-  "end": 9.16
- },
- {
-  "word": "Nazi",
-  "start": 9.34,
-  "end": 9.73
- },
- {
-  "word": "Germany",
-  "start": 9.73,
-  "end": 10.23
- },
- {
-  "word": "is",
-  "start": 10.23,
-  "end": 10.37
- },
- {
-  "word": "losing",
-  "start": 10.37,
-  "end": 10.87
- },
- {
-  "word": "the",
-  "start": 10.87,
-  "end": 10.98
- },
- {
-  "word": "economic",
-  "start": 10.98,
-  "end": 11.51
- },
- {
-  "word": "war",
-  "start": 11.51,
-  "end": 12.0
- },
- {
-  "word": "so",
-  "start": 12.0,
-  "end": 12.45
- },
- {
-  "word": "it",
-  "start": 12.45,
-  "end": 12.58
- },
- {
-  "word": "comes",
-  "start": 12.58,
-  "end": 12.87
- },
- {
-  "word": "up",
-  "start": 12.87,
-  "end": 13.0
- },
- {
-  "word": "with",
-  "start": 13.0,
-  "end": 13.13
+  "end": 1.79
  },
  {
   "word": "a",
-  "start": 13.13,
-  "end": 13.17
+  "start": 1.79,
+  "end": 1.83
  },
  {
-  "word": "plan",
-  "start": 13.17,
-  "end": 13.71
+  "word": "dam",
+  "start": 1.83,
+  "end": 2.27
  },
  {
-  "word": "flood",
-  "start": 13.82,
-  "end": 14.22
- },
- {
-  "word": "Britain",
-  "start": 14.22,
-  "end": 14.55
- },
- {
-  "word": "with",
-  "start": 14.55,
-  "end": 14.76
- },
- {
-  "word": "fake",
-  "start": 14.76,
-  "end": 15.15
- },
- {
-  "word": "money",
-  "start": 15.15,
-  "end": 15.62
- },
- {
-  "word": "and",
-  "start": 15.62,
-  "end": 15.77
- },
- {
-  "word": "crash",
-  "start": 15.77,
-  "end": 16.26
- },
- {
-  "word": "its",
-  "start": 16.26,
-  "end": 16.39
- },
- {
-  "word": "economy",
-  "start": 16.39,
-  "end": 17.01
- },
- {
-  "word": "The",
-  "start": 17.11,
-  "end": 17.2
- },
- {
-  "word": "job",
-  "start": 17.2,
-  "end": 17.57
- },
- {
-  "word": "goes",
-  "start": 17.57,
-  "end": 17.9
- },
- {
-  "word": "to",
-  "start": 17.9,
-  "end": 18.06
- },
- {
-  "word": "a",
-  "start": 18.06,
-  "end": 18.09
- },
- {
-  "word": "concentration",
-  "start": 18.09,
-  "end": 18.93
- },
- {
-  "word": "camp",
-  "start": 18.93,
-  "end": 19.48
- },
- {
-  "word": "Around",
-  "start": 19.48,
-  "end": 19.76
- },
- {
-  "word": "a",
-  "start": 19.76,
-  "end": 19.79
- },
- {
-  "word": "hundred",
-  "start": 19.79,
-  "end": 20.24
- },
- {
-  "word": "and",
-  "start": 20.24,
-  "end": 20.34
- },
- {
-  "word": "forty",
-  "start": 20.34,
-  "end": 20.67
- },
- {
-  "word": "prisoners",
-  "start": 20.67,
-  "end": 21.44
- },
- {
-  "word": "printers",
-  "start": 21.44,
-  "end": 22.18
- },
- {
-  "word": "engravers",
-  "start": 22.18,
-  "end": 23.0
- },
- {
-  "word": "and",
-  "start": 23.0,
-  "end": 23.3
- },
- {
-  "word": "bankers",
-  "start": 23.3,
-  "end": 24.0
- },
- {
-  "word": "are",
-  "start": 24.0,
-  "end": 24.13
- },
- {
-  "word": "pulled",
-  "start": 24.13,
-  "end": 24.44
- },
- {
-  "word": "together",
-  "start": 24.44,
-  "end": 24.91
- },
- {
-  "word": "in",
-  "start": 24.91,
-  "end": 25.04
- },
- {
-  "word": "a",
-  "start": 25.04,
-  "end": 25.07
- },
- {
-  "word": "locked",
-  "start": 25.07,
-  "end": 25.52
- },
- {
-  "word": "workshop",
-  "start": 25.52,
-  "end": 26.3
- },
- {
-  "word": "Their",
-  "start": 26.3,
-  "end": 26.45
- },
- {
-  "word": "orders",
-  "start": 26.45,
-  "end": 27.17
- },
- {
-  "word": "copy",
-  "start": 27.17,
-  "end": 27.6
- },
- {
-  "word": "the",
-  "start": 27.6,
-  "end": 27.7
- },
- {
-  "word": "British",
-  "start": 27.7,
-  "end": 28.07
- },
- {
-  "word": "pound",
-  "start": 28.07,
-  "end": 28.68
- },
- {
-  "word": "perfectly",
-  "start": 28.68,
-  "end": 29.42
- },
- {
-  "word": "If",
-  "start": 29.53,
-  "end": 29.66
- },
- {
-  "word": "they",
-  "start": 29.66,
-  "end": 29.79
- },
- {
-  "word": "fail",
-  "start": 29.79,
-  "end": 30.38
- },
- {
-  "word": "they",
-  "start": 30.48,
-  "end": 30.61
- },
- {
-  "word": "die",
-  "start": 30.61,
-  "end": 31.14
- },
- {
-  "word": "So",
-  "start": 31.26,
-  "end": 31.73
- },
- {
-  "word": "they",
-  "start": 31.73,
-  "end": 31.88
- },
- {
-  "word": "succeed",
-  "start": 31.88,
-  "end": 32.52
- },
- {
-  "word": "The",
-  "start": 32.63,
-  "end": 32.71
- },
- {
-  "word": "paper",
-  "start": 32.71,
-  "end": 33.4
- },
- {
-  "word": "The",
-  "start": 33.4,
-  "end": 33.57
- },
- {
-  "word": "ink",
-  "start": 33.57,
-  "end": 34.11
- },
- {
-  "word": "The",
-  "start": 34.11,
-  "end": 34.18
- },
- {
-  "word": "watermark",
-  "start": 34.18,
-  "end": 35.07
- },
- {
-  "word": "Even",
-  "start": 35.07,
-  "end": 35.36
- },
- {
-  "word": "the",
-  "start": 35.36,
-  "end": 35.42
- },
- {
-  "word": "serial",
-  "start": 35.42,
-  "end": 35.95
- },
- {
-  "word": "numbers",
-  "start": 35.95,
-  "end": 36.49
- },
- {
-  "word": "The",
-  "start": 36.62,
-  "end": 36.74
- },
- {
-  "word": "Bank",
-  "start": 36.74,
-  "end": 36.99
- },
- {
-  "word": "of",
-  "start": 36.99,
-  "end": 37.11
- },
- {
-  "word": "England",
-  "start": 37.11,
-  "end": 37.52
- },
- {
-  "word": "later",
-  "start": 37.52,
-  "end": 37.89
- },
- {
-  "word": "admitted",
-  "start": 37.89,
-  "end": 38.32
- },
- {
-  "word": "the",
-  "start": 38.32,
-  "end": 38.4
- },
- {
-  "word": "notes",
-  "start": 38.4,
-  "end": 38.72
- },
- {
-  "word": "were",
-  "start": 38.72,
-  "end": 38.9
- },
- {
-  "word": "almost",
-  "start": 38.9,
-  "end": 39.34
- },
- {
-  "word": "impossible",
-  "start": 39.34,
-  "end": 40.11
- },
- {
-  "word": "to",
-  "start": 40.11,
-  "end": 40.22
- },
- {
-  "word": "spot",
-  "start": 40.22,
-  "end": 40.81
- },
- {
-  "word": "In",
-  "start": 40.81,
-  "end": 40.95
- },
- {
-  "word": "total",
-  "start": 40.95,
-  "end": 41.59
- },
- {
-  "word": "they",
-  "start": 41.59,
-  "end": 41.7
- },
- {
-  "word": "printed",
-  "start": 41.7,
-  "end": 42.07
- },
- {
-  "word": "about",
-  "start": 42.07,
-  "end": 42.35
- },
- {
-  "word": "nine",
-  "start": 42.35,
-  "end": 42.79
- },
- {
-  "word": "million",
-  "start": 42.79,
-  "end": 43.35
- },
- {
-  "word": "notes",
-  "start": 43.35,
-  "end": 43.83
- },
- {
-  "word": "worth",
-  "start": 43.99,
-  "end": 44.24
- },
- {
-  "word": "over",
-  "start": 44.24,
-  "end": 44.58
- },
- {
-  "word": "a",
-  "start": 44.58,
-  "end": 44.61
- },
- {
-  "word": "hundred",
-  "start": 44.61,
-  "end": 45.08
- },
- {
-  "word": "and",
-  "start": 45.08,
-  "end": 45.19
- },
- {
-  "word": "thirty",
-  "start": 45.19,
-  "end": 45.61
- },
- {
-  "word": "million",
-  "start": 45.61,
-  "end": 46.13
- },
- {
-  "word": "pounds",
-  "start": 46.13,
-  "end": 46.74
- },
- {
-  "word": "But",
-  "start": 46.87,
-  "end": 47.0
- },
- {
-  "word": "the",
-  "start": 47.0,
-  "end": 47.09
- },
- {
-  "word": "plan",
-  "start": 47.09,
-  "end": 47.43
- },
- {
-  "word": "to",
-  "start": 47.43,
-  "end": 47.53
- },
- {
-  "word": "drop",
-  "start": 47.53,
-  "end": 47.83
- },
- {
-  "word": "them",
-  "start": 47.83,
-  "end": 47.99
- },
- {
-  "word": "on",
-  "start": 47.99,
-  "end": 48.15
- },
- {
-  "word": "Britain",
-  "start": 48.15,
-  "end": 48.67
- },
- {
-  "word": "never",
-  "start": 48.67,
-  "end": 48.97
- },
- {
-  "word": "happened",
-  "start": 48.97,
-  "end": 49.55
- },
- {
-  "word": "Instead",
-  "start": 49.68,
-  "end": 50.39
- },
- {
-  "word": "the",
-  "start": 50.39,
-  "end": 50.52
- },
- {
-  "word": "Nazis",
-  "start": 50.52,
-  "end": 51.01
- },
- {
-  "word": "used",
-  "start": 51.01,
-  "end": 51.22
- },
- {
-  "word": "the",
-  "start": 51.22,
-  "end": 51.3
- },
- {
-  "word": "fake",
-  "start": 51.3,
-  "end": 51.66
- },
- {
-  "word": "cash",
-  "start": 51.66,
-  "end": 52.07
- },
- {
-  "word": "to",
-  "start": 52.07,
-  "end": 52.17
- },
- {
-  "word": "pay",
-  "start": 52.17,
-  "end": 52.46
- },
- {
-  "word": "spies",
-  "start": 52.46,
-  "end": 53.06
- },
- {
-  "word": "and",
-  "start": 53.06,
-  "end": 53.23
- },
- {
-  "word": "buy",
-  "start": 53.23,
-  "end": 53.42
- },
- {
-  "word": "supplies",
-  "start": 53.42,
-  "end": 54.16
- },
- {
-  "word": "When",
-  "start": 54.31,
-  "end": 54.45
- },
- {
-  "word": "the",
-  "start": 54.45,
-  "end": 54.52
- },
- {
-  "word": "war",
-  "start": 54.52,
-  "end": 54.79
- },
- {
-  "word": "ended",
-  "start": 54.79,
-  "end": 55.33
- },
- {
-  "word": "the",
-  "start": 55.33,
-  "end": 55.42
- },
- {
-  "word": "rest",
-  "start": 55.42,
-  "end": 55.82
- },
- {
-  "word": "was",
-  "start": 55.82,
-  "end": 56.02
- },
- {
-  "word": "dumped",
-  "start": 56.02,
-  "end": 56.44
- },
- {
-  "word": "in",
-  "start": 56.44,
-  "end": 56.56
- },
- {
-  "word": "an",
-  "start": 56.56,
-  "end": 56.66
- },
- {
-  "word": "Austrian",
-  "start": 56.66,
-  "end": 57.22
- },
- {
-  "word": "lake",
-  "start": 57.22,
-  "end": 57.64
- },
- {
-  "word": "And",
-  "start": 57.76,
-  "end": 57.88
- },
- {
-  "word": "the",
-  "start": 57.88,
-  "end": 57.94
- },
- {
-  "word": "prisoners",
-  "start": 57.94,
-  "end": 58.63
- },
- {
-  "word": "Many",
-  "start": 58.75,
-  "end": 59.03
- },
- {
-  "word": "survived",
-  "start": 59.03,
-  "end": 59.76
- },
- {
-  "word": "because",
-  "start": 59.76,
-  "end": 60.2
- },
- {
-  "word": "they",
-  "start": 60.2,
-  "end": 60.31
- },
- {
-  "word": "were",
-  "start": 60.31,
-  "end": 60.45
- },
- {
-  "word": "useful",
-  "start": 60.45,
-  "end": 61.11
- },
- {
-  "word": "The",
-  "start": 61.11,
-  "end": 61.2
- },
- {
-  "word": "Bank",
-  "start": 61.2,
-  "end": 61.47
- },
- {
-  "word": "of",
-  "start": 61.47,
-  "end": 61.59
- },
- {
-  "word": "England",
-  "start": 61.59,
-  "end": 61.95
+  "word": "One",
+  "start": 2.45,
+  "end": 2.69
  },
  {
   "word": "had",
-  "start": 61.95,
-  "end": 62.28
+  "start": 2.69,
+  "end": 2.94
  },
  {
-  "word": "to",
-  "start": 62.28,
-  "end": 62.4
+  "word": "a",
+  "start": 2.94,
+  "end": 2.99
  },
  {
-  "word": "withdraw",
-  "start": 62.4,
-  "end": 62.91
+  "word": "strange",
+  "start": 2.99,
+  "end": 3.55
  },
  {
-  "word": "its",
-  "start": 62.91,
-  "end": 63.09
+  "word": "rule",
+  "start": 3.55,
+  "end": 3.99
  },
  {
-  "word": "big",
-  "start": 63.09,
-  "end": 63.33
+  "word": "pour",
+  "start": 4.1,
+  "end": 4.33
  },
  {
-  "word": "notes",
-  "start": 63.33,
-  "end": 63.81
+  "word": "the",
+  "start": 4.33,
+  "end": 4.43
+ },
+ {
+  "word": "concrete",
+  "start": 4.43,
+  "end": 4.96
+ },
+ {
+  "word": "in",
+  "start": 4.96,
+  "end": 5.1
+ },
+ {
+  "word": "small",
+  "start": 5.1,
+  "end": 5.49
+ },
+ {
+  "word": "blocks",
+  "start": 5.49,
+  "end": 6.02
+ },
+ {
+  "word": "and",
+  "start": 6.02,
+  "end": 6.28
+ },
+ {
+  "word": "run",
+  "start": 6.28,
+  "end": 6.5
+ },
+ {
+  "word": "cold",
+  "start": 6.5,
+  "end": 6.87
+ },
+ {
+  "word": "water",
+  "start": 6.87,
+  "end": 7.24
+ },
+ {
+  "word": "through",
+  "start": 7.24,
+  "end": 7.5
+ },
+ {
+  "word": "every",
+  "start": 7.6,
+  "end": 7.96
+ },
+ {
+  "word": "single",
+  "start": 7.96,
+  "end": 8.34
+ },
+ {
+  "word": "one",
+  "start": 8.34,
+  "end": 8.7
+ },
+ {
+  "word": "His",
+  "start": 8.86,
+  "end": 9.04
+ },
+ {
+  "word": "rival",
+  "start": 9.04,
+  "end": 9.5
+ },
+ {
+  "word": "laughed",
+  "start": 9.5,
+  "end": 10.22
+ },
+ {
+  "word": "He",
+  "start": 10.22,
+  "end": 10.34
+ },
+ {
+  "word": "poured",
+  "start": 10.34,
+  "end": 10.66
+ },
+ {
+  "word": "the",
+  "start": 10.66,
+  "end": 10.74
+ },
+ {
+  "word": "whole",
+  "start": 10.74,
+  "end": 11.16
+ },
+ {
+  "word": "dam",
+  "start": 11.16,
+  "end": 11.49
+ },
+ {
+  "word": "in",
+  "start": 11.49,
+  "end": 11.6
+ },
+ {
+  "word": "one",
+  "start": 11.6,
+  "end": 12.0
+ },
+ {
+  "word": "go",
+  "start": 12.0,
+  "end": 12.44
+ },
+ {
+  "word": "and",
+  "start": 12.44,
+  "end": 12.61
+ },
+ {
+  "word": "finished",
+  "start": 12.61,
+  "end": 13.0
+ },
+ {
+  "word": "months",
+  "start": 13.0,
+  "end": 13.49
+ },
+ {
+  "word": "early",
+  "start": 13.49,
+  "end": 13.98
  },
  {
   "word": "The",
-  "start": 63.97,
-  "end": 64.05
+  "start": 14.06,
+  "end": 14.14
  },
  {
-  "word": "perfect",
-  "start": 64.05,
-  "end": 64.63
+  "word": "mayor",
+  "start": 14.14,
+  "end": 14.52
  },
  {
-  "word": "fake",
-  "start": 64.63,
-  "end": 65.05
+  "word": "cheered",
+  "start": 14.52,
+  "end": 15.25
  },
  {
-  "word": "was",
-  "start": 65.05,
-  "end": 65.22
+  "word": "The",
+  "start": 15.25,
+  "end": 15.31
  },
  {
-  "word": "real",
-  "start": 65.22,
-  "end": 65.59
+  "word": "newspapers",
+  "start": 15.31,
+  "end": 15.96
  },
  {
-  "word": "enough",
-  "start": 65.59,
-  "end": 65.87
+  "word": "called",
+  "start": 15.96,
+  "end": 16.25
+ },
+ {
+  "word": "him",
+  "start": 16.25,
+  "end": 16.41
+ },
+ {
+  "word": "a",
+  "start": 16.41,
+  "end": 16.45
+ },
+ {
+  "word": "genius",
+  "start": 16.45,
+  "end": 17.25
+ },
+ {
+  "word": "Some",
+  "start": 17.45,
+  "end": 17.68
+ },
+ {
+  "word": "time",
+  "start": 17.68,
+  "end": 17.94
+ },
+ {
+  "word": "later",
+  "start": 17.94,
+  "end": 18.49
+ },
+ {
+  "word": "the",
+  "start": 18.49,
+  "end": 18.56
+ },
+ {
+  "word": "dam",
+  "start": 18.56,
+  "end": 18.92
+ },
+ {
+  "word": "started",
+  "start": 18.92,
+  "end": 19.33
  },
  {
   "word": "to",
-  "start": 65.87,
-  "end": 66.0
+  "start": 19.33,
+  "end": 19.41
  },
  {
-  "word": "change",
-  "start": 66.0,
-  "end": 66.43
+  "word": "crack",
+  "start": 19.41,
+  "end": 20.06
  },
  {
-  "word": "real",
-  "start": 66.43,
-  "end": 66.78
+  "word": "Because",
+  "start": 20.06,
+  "end": 20.42
  },
  {
-  "word": "money",
-  "start": 66.78,
-  "end": 67.23
+  "word": "concrete",
+  "start": 20.42,
+  "end": 20.95
+ },
+ {
+  "word": "doesn't",
+  "start": 20.95,
+  "end": 21.29
+ },
+ {
+  "word": "dry",
+  "start": 21.29,
+  "end": 21.83
+ },
+ {
+  "word": "It",
+  "start": 21.93,
+  "end": 22.05
+ },
+ {
+  "word": "heats",
+  "start": 22.05,
+  "end": 22.4
+ },
+ {
+  "word": "up",
+  "start": 22.4,
+  "end": 22.73
+ },
+ {
+  "word": "In",
+  "start": 22.95,
+  "end": 23.06
+ },
+ {
+  "word": "a",
+  "start": 23.06,
+  "end": 23.11
+ },
+ {
+  "word": "giant",
+  "start": 23.11,
+  "end": 23.66
+ },
+ {
+  "word": "pour",
+  "start": 23.66,
+  "end": 24.23
+ },
+ {
+  "word": "that",
+  "start": 24.23,
+  "end": 24.42
+ },
+ {
+  "word": "heat",
+  "start": 24.42,
+  "end": 24.69
+ },
+ {
+  "word": "has",
+  "start": 24.69,
+  "end": 24.9
+ },
+ {
+  "word": "nowhere",
+  "start": 24.9,
+  "end": 25.37
+ },
+ {
+  "word": "to",
+  "start": 25.37,
+  "end": 25.44
+ },
+ {
+  "word": "go",
+  "start": 25.44,
+  "end": 25.93
+ },
+ {
+  "word": "The",
+  "start": 25.93,
+  "end": 26.0
+ },
+ {
+  "word": "core",
+  "start": 26.0,
+  "end": 26.37
+ },
+ {
+  "word": "got",
+  "start": 26.37,
+  "end": 26.58
+ },
+ {
+  "word": "scorching",
+  "start": 26.58,
+  "end": 27.25
+ },
+ {
+  "word": "hot",
+  "start": 27.25,
+  "end": 27.67
+ },
+ {
+  "word": "while",
+  "start": 27.67,
+  "end": 27.84
+ },
+ {
+  "word": "the",
+  "start": 27.84,
+  "end": 27.99
+ },
+ {
+  "word": "outside",
+  "start": 27.99,
+  "end": 28.51
+ },
+ {
+  "word": "stayed",
+  "start": 28.51,
+  "end": 28.82
+ },
+ {
+  "word": "cool",
+  "start": 28.82,
+  "end": 29.28
+ },
+ {
+  "word": "Hot",
+  "start": 29.42,
+  "end": 29.67
+ },
+ {
+  "word": "concrete",
+  "start": 29.67,
+  "end": 30.2
+ },
+ {
+  "word": "expands",
+  "start": 30.2,
+  "end": 31.07
+ },
+ {
+  "word": "Cool",
+  "start": 31.07,
+  "end": 31.41
+ },
+ {
+  "word": "concrete",
+  "start": 31.41,
+  "end": 31.97
+ },
+ {
+  "word": "doesn't",
+  "start": 31.97,
+  "end": 32.6
+ },
+ {
+  "word": "The",
+  "start": 32.6,
+  "end": 32.67
+ },
+ {
+  "word": "stress",
+  "start": 32.67,
+  "end": 33.19
+ },
+ {
+  "word": "tore",
+  "start": 33.19,
+  "end": 33.56
+ },
+ {
+  "word": "the",
+  "start": 33.56,
+  "end": 33.65
+ },
+ {
+  "word": "wall",
+  "start": 33.65,
+  "end": 33.93
+ },
+ {
+  "word": "apart",
+  "start": 33.93,
+  "end": 34.42
+ },
+ {
+  "word": "and",
+  "start": 34.42,
+  "end": 34.56
+ },
+ {
+  "word": "water",
+  "start": 34.56,
+  "end": 34.92
+ },
+ {
+  "word": "leaked",
+  "start": 34.92,
+  "end": 35.23
+ },
+ {
+  "word": "through",
+  "start": 35.23,
+  "end": 35.53
+ },
+ {
+  "word": "within",
+  "start": 35.53,
+  "end": 35.93
+ },
+ {
+  "word": "weeks",
+  "start": 35.93,
+  "end": 36.45
+ },
+ {
+  "word": "Engineers",
+  "start": 36.65,
+  "end": 37.19
+ },
+ {
+  "word": "knew",
+  "start": 37.19,
+  "end": 37.47
+ },
+ {
+  "word": "this",
+  "start": 37.47,
+  "end": 37.68
+ },
+ {
+  "word": "risk",
+  "start": 37.68,
+  "end": 38.29
+ },
+ {
+  "word": "Hoover",
+  "start": 38.29,
+  "end": 38.58
+ },
+ {
+  "word": "Dam",
+  "start": 38.58,
+  "end": 38.92
+ },
+ {
+  "word": "would",
+  "start": 38.92,
+  "end": 39.17
+ },
+ {
+  "word": "have",
+  "start": 39.17,
+  "end": 39.31
+ },
+ {
+  "word": "taken",
+  "start": 39.31,
+  "end": 39.47
+ },
+ {
+  "word": "about",
+  "start": 39.47,
+  "end": 39.74
+ },
+ {
+  "word": "125",
+  "start": 39.74,
+  "end": 41.1
+ },
+ {
+  "word": "years",
+  "start": 41.1,
+  "end": 41.63
+ },
+ {
+  "word": "to",
+  "start": 41.63,
+  "end": 41.72
+ },
+ {
+  "word": "cool",
+  "start": 41.72,
+  "end": 42.02
+ },
+ {
+  "word": "on",
+  "start": 42.02,
+  "end": 42.16
+ },
+ {
+  "word": "its",
+  "start": 42.16,
+  "end": 42.32
+ },
+ {
+  "word": "own",
+  "start": 42.32,
+  "end": 42.74
+ },
+ {
+  "word": "So",
+  "start": 42.74,
+  "end": 43.34
+ },
+ {
+  "word": "they",
+  "start": 43.34,
+  "end": 43.46
+ },
+ {
+  "word": "buried",
+  "start": 43.46,
+  "end": 43.81
+ },
+ {
+  "word": "hundreds",
+  "start": 43.81,
+  "end": 44.39
+ },
+ {
+  "word": "of",
+  "start": 44.39,
+  "end": 44.48
+ },
+ {
+  "word": "miles",
+  "start": 44.48,
+  "end": 44.87
+ },
+ {
+  "word": "of",
+  "start": 44.87,
+  "end": 44.97
+ },
+ {
+  "word": "cooling",
+  "start": 44.97,
+  "end": 45.4
+ },
+ {
+  "word": "pipes",
+  "start": 45.4,
+  "end": 45.74
+ },
+ {
+  "word": "inside",
+  "start": 45.74,
+  "end": 46.17
+ },
+ {
+  "word": "it",
+  "start": 46.17,
+  "end": 46.44
+ },
+ {
+  "word": "The",
+  "start": 46.44,
+  "end": 46.54
+ },
+ {
+  "word": "careful",
+  "start": 46.54,
+  "end": 46.99
+ },
+ {
+  "word": "engineer's",
+  "start": 46.99,
+  "end": 47.51
+ },
+ {
+  "word": "slow",
+  "start": 47.51,
+  "end": 47.93
+ },
+ {
+  "word": "dam",
+  "start": 47.93,
+  "end": 48.33
+ },
+ {
+  "word": "still",
+  "start": 48.33,
+  "end": 48.74
+ },
+ {
+  "word": "stands",
+  "start": 48.74,
+  "end": 49.39
+ },
+ {
+  "word": "Speed",
+  "start": 49.5,
+  "end": 49.98
+ },
+ {
+  "word": "built",
+  "start": 49.98,
+  "end": 50.36
+ },
+ {
+  "word": "one",
+  "start": 50.36,
+  "end": 50.57
+ },
+ {
+  "word": "dam",
+  "start": 50.57,
+  "end": 50.92
+ },
+ {
+  "word": "Science",
+  "start": 51.06,
+  "end": 51.68
+ },
+ {
+  "word": "built",
+  "start": 51.68,
+  "end": 51.92
+ },
+ {
+  "word": "the",
+  "start": 51.92,
+  "end": 52.08
+ },
+ {
+  "word": "other",
+  "start": 52.08,
+  "end": 52.4
  }
 ]

@@ -60,14 +60,14 @@ export const Crane: React.FC<{ p: V3; s?: number; load?: number; f?: number }> =
   </group>
 );
 /* detailed dam: layered canyon walls, thick wall with gates, crest road + lamps, intake towers, lake, river; jets spray from crack points when leak>0 */
-export const Dam3D2: React.FC<{ p: V3; w?: number; h?: number; built?: number; lake?: boolean; crack?: number; leak?: number; grid?: [number, number]; pipes?: number; tint?: string; s?: number; f?: number; gates?: boolean }> = ({ p, w = 4.4, h = 3.6, built = 1, lake = true, crack = 0, leak = 0, grid = [7, 4], pipes = 0, tint = "#b7bcc6", s = 1, f = 0, gates = true }) => {
+export const Dam3D2: React.FC<{ p: V3; w?: number; h?: number; built?: number; lake?: boolean; crack?: number; leak?: number; grid?: [number, number]; pipes?: number; tint?: string; s?: number; f?: number; gates?: boolean; cliffs?: boolean }> = ({ p, w = 4.4, h = 3.6, built = 1, lake = true, crack = 0, leak = 0, grid = [7, 4], pipes = 0, tint = "#b7bcc6", s = 1, f = 0, gates = true, cliffs = true }) => {
   const hb = Math.max(0.02, h * built), th = 1.6, lay = ["#9a5a30", "#b86f3c", "#c88a50", "#a86a3a", "#d8a060"];
   return (
     <group position={p} scale={s}>
-      {[-1, 1].map((sd) => <group key={sd} position={[sd * (w / 2 + 1.5), 0, -0.4]}>
+      {cliffs ? [-1, 1].map((sd) => <group key={sd} position={[sd * (w / 2 + 1.5), 0, -0.4]}>
         {lay.map((c, i) => <Box key={i} p={[sd * i * 0.18, 0.55 + i * 1.0, 0]} s={[3.0 - i * 0.32, 1.0, 4.6 - i * 0.2]} color={c} line={3} />)}
         <Box p={[sd * 0.9, 5.45, 0]} s={[1.5, 0.35, 3.6]} color="#6a8a4a" line={2} />
-      </group>)}
+      </group>) : null}
       {lake ? <><Box p={[0, (h + 0.9) / 2, -th / 2 - 3.0]} s={[w + 0.2, h + 0.9, 6]} color="#3a9ae0" line={2} /><Box p={[0, h + 0.92, -th / 2 - 3.0]} s={[w + 0.1, 0.06, 5.9]} color="#8fd0ff" line={0} />{[0.25, 0.55].map((k) => <Box key={k} p={[0, h + 0.1 + k, -th / 2 + 0.02]} s={[w * 0.8, 0.06, 0.04]} color="#8fd0ff" line={0} />)}</> : null}
       <Box p={[0, hb / 2, 0]} s={[w, hb, th]} color={tint} line={3} />
       <Box p={[0, hb + 0.05, 0]} s={[w + 0.1, 0.12, th + 0.1]} color="#4a4f58" line={2} />

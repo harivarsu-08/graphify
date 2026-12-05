@@ -1,3 +1,4 @@
+import { PaintEnv } from "../style/extra11";
 // Thumbnails (1280x720) for the Forger and Bernhard Shorts.
 import React from "react";
 import { AbsoluteFill } from "remotion";
@@ -95,9 +96,9 @@ export const ThumbDamV: React.FC = () => (
       <color attach="background" args={["#7ec8f0"]} />
       <Cam t={0} keys={KV} />
       <Lights warm="#fff0d0" />
-      <Floor kind="plank" a="#4a8a3a" b="#438036" unit={1.4} w={40} d={30} />
+      <PaintEnv mood="day" />
       <Glow p={[0, 5, -3]} r={8} color="rgba(255,250,200,1)" o={0.3} />
-      <Dam3D2 p={[0.2, 1.3, -3.6]} s={0.78} crack={1} leak={1} tint="#a8acb4" />
+      <Dam3D2 cliffs={false} p={[0.2, 1.3, -3.6]} s={0.78} crack={1} leak={1} tint="#a8acb4" />
       <Person p={[-1.35, 0, 0.8]} h={4.4} look={engR} f={0} pose={{ mood: "shock", nerv: 0.6, sweat: 1, lookX: 0.5, arms: "head", armK: 1, hunch: 0.2 }} />
       <Person p={[1.5, 0, -0.2]} h={3.6} look={engC} f={4} pose={{ mood: "grin", lookX: -0.5, flip: true, arms: "chest", armK: 1 }} />
     </ThreeCanvas>

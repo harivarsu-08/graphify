@@ -45,3 +45,21 @@ export const Headline: React.FC<{ p: V3; rot?: V3; w?: number; h?: number; head:
     c.fillStyle = "#cfd6e0"; c.fillRect(W * 0.12, H * 0.5, W * 0.76, H * 0.22); c.strokeStyle = INK; c.lineWidth = 3; c.strokeRect(W * 0.12, H * 0.5, W * 0.76, H * 0.22);
   }} />
 );
+
+/* A whole dam in a gorge: rock cliffs both sides, thick concrete wall (textured face), crest, reservoir behind, river below.
+   built 0..1 raises the wall; lake shows the reservoir; crack/leak/grid/pipes forward to the face texture. */
+import { Box } from "./toon";
+export const Dam3D: React.FC<{ p: V3; w?: number; h?: number; built?: number; lake?: boolean; crack?: number; leak?: number; grid?: [number, number]; pipes?: number; tint?: string; s?: number }> = ({ p, w = 4.2, h = 3.4, built = 1, lake = true, crack = 0, leak = 0, grid = [6, 4], pipes = 0, tint = "#b7bcc6", s = 1 }) => {
+  const hb = Math.max(0.02, h * built), th = 1.5;
+  return (
+    <group position={p} scale={s}>
+      <Box p={[-w / 2 - 1.3, 2.4, -0.4]} s={[2.6, 4.8, 4.4]} color="#8a6a4a" line={3} /><Box p={[-w / 2 - 1.5, 4.9, -0.6]} s={[2.0, 0.8, 3.6]} color="#6a8a4a" line={2} />
+      <Box p={[w / 2 + 1.3, 2.4, -0.4]} s={[2.6, 4.8, 4.4]} color="#8a6a4a" line={3} /><Box p={[w / 2 + 1.5, 4.9, -0.6]} s={[2.0, 0.8, 3.6]} color="#6a8a4a" line={2} />
+      {lake ? <><Box p={[0, (h + 1.0) / 2, -th / 2 - 2.8]} s={[w + 0.2, h + 1.0, 5.6]} color="#3a9ae0" line={2} /><Box p={[0, h + 1.02, -th / 2 - 2.8]} s={[w + 0.1, 0.06, 5.5]} color="#8fd0ff" line={0} />{[0.3, 0.6].map((k) => <Box key={k} p={[0, h + 0.1 + k, -th / 2 + 0.02]} s={[w * 0.8, 0.06, 0.04]} color="#8fd0ff" line={0} />)}</> : null}
+      <Box p={[0, hb / 2, 0]} s={[w, hb, th]} color={tint} line={3} />
+      <Box p={[0, hb + 0.06, 0]} s={[w + 0.1, 0.14, th + 0.1]} color="#8a909c" line={2} />
+      <DamWall p={[0, hb / 2, th / 2 + 0.02]} w={w} h={hb} grid={grid} pipes={pipes} crack={crack} leak={leak} tint={tint} />
+      {leak > 0 ? <Box p={[0, 0.03, th / 2 + 1.6]} s={[w * 0.9, 0.05, 3.2]} color="#3ab0ff" line={1} /> : <Box p={[0, 0.03, th / 2 + 1.8]} s={[w * 0.5, 0.05, 3.6]} color="#3a9ae0" line={1} />}
+    </group>
+  );
+};

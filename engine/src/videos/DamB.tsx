@@ -7,9 +7,9 @@ import { Floor, WallDoor, SideWall, Glow, Dust } from "../style/props";
 import { Cam } from "../style/extra";
 import { Slab } from "../style/extra7";
 import { Hourglass } from "../style/extra7";
-import { DamWall, HeatBlock } from "../style/extra9";
+import { DamWall, HeatBlock, Dam3D } from "../style/extra9";
 import { Ctx } from "./LustigShared";
-import { engC, engR, kk, Hills } from "./DamA";
+import { engC, engR, kk, kd, Hills } from "./DamA";
 
 const E = Easing, pop = (t: number, a: number) => seg(t, a, a + 0.26, E.out(E.back(3)));
 const Lab: React.FC<{ warm?: string }> = ({ warm = "#fff0d0" }) => (<><Lights warm={warm} /><Floor kind="tile" a="#3a4a5a" b="#334352" unit={1.4} w={30} d={24} /><WallDoor z={-7} W={28} kind="plain" a="#2a3a4a" b="#243242" base="#10181e" /></>);
@@ -50,12 +50,12 @@ export const S8 = ({ t, f }: Ctx) => {
 export const S9 = ({ t, f }: Ctx) => {
   const hv = pop(t, 38.29), yr = pop(t, 39.74), n = Math.round(125 * seg(t, 39.74, 41.1, E.out(E.cubic)));
   return (<>
-    <Cam t={t} keys={kk(36.6, 42.8, [0, 3.0, 9.6], [0, 3.3, -2.2], [0, 3.0, 8.0], [0, 3.4, -2.2], 56, 50)} />
+    <Cam t={t} keys={kd(36.6, 42.8)} />
     <Out />
-    <DamWall p={[0, 3.5, -3.4]} w={5.0} h={4.4} grid={[6, 5]} />
+    <Dam3D p={[0, 0, -5.0]} h={4.0} grid={[6, 5]} />
     <Person p={[-1.45, 0, -0.8]} h={3.2} look={engC} f={f} pose={{ mood: "smile", lookX: 0.6, arms: "point", armK: seg(t, 36.8, 37.2) }} />
     <group position={[0, 6.0, -1.0]} scale={hv + 0.001}><Slab p={[0, 0, 0]} s={[3.0, 0.65]} text="HOOVER DAM" bg="#1b1b2a" fg="#ffd23a" size={50} /></group>
-    <group position={[0.3, 3.6, -2.0]} scale={yr + 0.001}><CanvasPlane p={[0, 0, 0]} s={[3.0, 1.0]} px={[360, 120]} frame={INK} draw={(c, W, H) => { c.fillStyle = "#e5233a"; c.fillRect(0, 0, W, H); c.fillStyle = "#fff"; c.font = "900 66px Inter, Arial"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText(`${n} YEARS`, W / 2, H / 2 + 4); }} /></group>
+    <group position={[0.3, 3.2, -2.0]} scale={yr + 0.001}><CanvasPlane p={[0, 0, 0]} s={[3.0, 1.0]} px={[360, 120]} frame={INK} draw={(c, W, H) => { c.fillStyle = "#e5233a"; c.fillRect(0, 0, W, H); c.fillStyle = "#fff"; c.font = "900 66px Inter, Arial"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText(`${n} YEARS`, W / 2, H / 2 + 4); }} /></group>
     <Dust t={t} area={[6, 5, 4]} />
   </>);
 };
@@ -64,9 +64,9 @@ export const S9 = ({ t, f }: Ctx) => {
 export const S10 = ({ t, f }: Ctx) => {
   const pp = seg(t, 43.46, 45.9, E.linear), mi = pop(t, 43.81), cp = pop(t, 44.97);
   return (<>
-    <Cam t={t} keys={kk(42.7, 46.5, [0, 3.0, 9.4], [0, 3.1, -2.2], [0, 3.0, 8.0], [0, 3.2, -2.2], 56, 50)} />
+    <Cam t={t} keys={kd(42.7, 46.5)} />
     <Out />
-    <DamWall p={[0, 2.9, -3.0]} w={4.6} h={3.4} grid={[6, 5]} pipes={pp} />
+    <Dam3D p={[0, 0, -5.0]} grid={[6, 5]} pipes={pp} />
     <Person p={[-1.6, 0, -0.8]} h={3.0} look={engC} f={f} pose={{ mood: "grin", lookX: 0.6, arms: "up", armK: seg(t, 45.2, 45.6) }} />
     <group position={[0, 5.7, -1.0]} scale={mi + 0.001}><Slab p={[0, 0, 0]} s={[3.4, 0.62]} text="HUNDREDS OF MILES" bg="#1b1b2a" fg="#ffd23a" size={42} /></group>
     <group position={[0, 5.0, -1.0]} scale={cp + 0.001}><Slab p={[0, 0, 0]} s={[3.0, 0.62]} text="COOLING PIPES" bg="#2f9be0" fg="#fff" size={44} /></group>
@@ -79,10 +79,10 @@ export const S10 = ({ t, f }: Ctx) => {
 export const S11 = ({ t, f }: Ctx) => {
   const ss = pop(t, 48.74), up = seg(t, 48.74, 49.1);
   return (<>
-    <Cam t={t} keys={kk(46.4, 49.6, [0, 3.0, 9.4], [0, 3.3, -2.2], [0, 3.0, 7.8], [0, 3.4, -2.2], 56, 50)} />
+    <Cam t={t} keys={kd(46.4, 49.6)} />
     <Out />
     <Glow p={[0, 5, -3]} r={8} color="rgba(255,250,200,1)" o={0.3} />
-    <DamWall p={[0, 3.6, -3.4]} w={5.2} h={3.8} grid={[6, 4]} pipes={1} />
+    <Dam3D p={[0, 0, -5.0]} grid={[6, 4]} />
     <Person p={[0, 0, -0.8]} h={4.1} look={engC} f={f} pose={{ mood: "grin", lookX: 0, arms: t < 48.7 ? "chest" : "up", armK: t < 48.7 ? 1 : up, air: 0.06 * up * Math.abs(Math.sin(f * 0.3)) }} />
     <group position={[0, 5.9, -1.0]} scale={ss + 0.001}><Slab p={[0, 0, 0]} s={[3.0, 0.7]} text="STILL STANDS" bg="#1f9a4a" fg="#fff" size={52} /></group>
     <Dust t={t} area={[6, 5, 4]} />
@@ -95,10 +95,10 @@ export const S12 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={kk(49.4, 52.7, [0, 3.0, 9.4], [0, 3.2, -2.2], [0, 3.0, 8.4], [0, 3.3, -2.2], 56, 52)} />
     <Out />
-    <DamWall p={[-1.5, 3.5, -3.0]} w={2.8} h={3.6} crack={1} leak={0.9} tint="#a8acb4" />
-    <DamWall p={[1.5, 3.5, -3.0]} w={2.8} h={3.6} grid={[4, 4]} pipes={1} />
-    <Person p={[-1.5, 0, -0.8]} h={3.0} look={engR} f={f} pose={{ mood: "shock", lookX: 0.4, arms: "head", armK: 1, nerv: 0.5 }} />
-    <Person p={[1.5, 0, -0.8]} h={3.0} look={engC} f={f + 4} pose={{ mood: "grin", lookX: -0.4, flip: true, arms: "up", armK: 1 }} />
+    <Dam3D p={[-2.0, 2.2, -3.6]} s={0.45} crack={1} leak={0.9} tint="#a8acb4" />
+    <Dam3D p={[2.0, 2.2, -3.6]} s={0.45} grid={[5, 4]} />
+    <Person p={[-1.3, 0, -0.5]} h={2.6} look={engR} f={f} pose={{ mood: "shock", lookX: 0.4, arms: "head", armK: 1, nerv: 0.5 }} />
+    <Person p={[1.3, 0, -0.5]} h={2.6} look={engC} f={f + 4} pose={{ mood: "grin", lookX: -0.4, flip: true, arms: "up", armK: 1 }} />
     <group position={[-1.3, 5.8, -1.0]} scale={sp + 0.001}><Slab p={[0, 0, 0]} s={[2.1, 0.65]} text="SPEED" bg="#e08a2a" fg="#fff" size={54} /></group>
     <group position={[1.3, 5.8, -1.0]} scale={sc + 0.001}><Slab p={[0, 0, 0]} s={[2.1, 0.65]} text="SCIENCE" bg="#1f9a4a" fg="#fff" size={50} /></group>
     <Dust t={t} area={[6, 5, 4]} />{void [Cyl, SideWall, lerp, Hourglass]}

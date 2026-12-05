@@ -8,6 +8,8 @@ import { Cam } from "../style/extra";
 import { CashStack, Chandelier } from "../style/extra2";
 import { Painting } from "../style/extra7";
 import { Note } from "../style/extra8";
+import { DamWall } from "../style/extra9";
+import { engR, engC } from "./DamA";
 import { painterL, officerL } from "./ForgerA";
 import { prisL, expertL } from "./BernhardA";
 
@@ -83,5 +85,22 @@ export const ThumbBernhardV: React.FC = () => (
     </ThreeCanvas>
     <div style={{ ...TV, top: 46, fontSize: 100, color: "#ffd23a" }}>Nazi <span style={{ color: "#fff" }}>money</span></div>
     <div style={{ ...TV, top: 154, fontSize: 130, color: "#ff3b3b" }}>factory</div>
+  </AbsoluteFill>
+);
+
+export const ThumbDamV: React.FC = () => (
+  <AbsoluteFill style={{ background: "#7ec8f0", filter: "saturate(1.25) contrast(1.08)" }}>
+    <ThreeCanvas width={720} height={1280} camera={{ fov: 56, position: [0, 3.0, 9.0], near: 0.1, far: 200 }} gl={{ antialias: true }}>
+      <color attach="background" args={["#7ec8f0"]} />
+      <Cam t={0} keys={KV} />
+      <Lights warm="#fff0d0" />
+      <Floor kind="plank" a="#4a8a3a" b="#438036" unit={1.4} w={40} d={30} />
+      <Glow p={[0, 5, -3]} r={8} color="rgba(255,250,200,1)" o={0.3} />
+      <DamWall p={[0, 4.6, -1.6]} w={4.4} h={3.9} crack={1} leak={0.9} tint="#a8acb4" />
+      <Person p={[-1.35, 0, 0.8]} h={4.4} look={engR} f={0} pose={{ mood: "shock", nerv: 0.6, sweat: 1, lookX: 0.5, arms: "head", armK: 1, hunch: 0.2 }} />
+      <Person p={[1.5, 0, -0.2]} h={3.6} look={engC} f={4} pose={{ mood: "grin", lookX: -0.5, flip: true, arms: "chest", armK: 1 }} />
+    </ThreeCanvas>
+    <div style={{ ...TV, top: 40, fontSize: 130, color: "#ffd23a" }}>His dam</div>
+    <div style={{ ...TV, top: 160, fontSize: 130, color: "#ff3b3b" }}>cracked</div>
   </AbsoluteFill>
 );
